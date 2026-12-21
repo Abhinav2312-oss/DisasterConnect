@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Dashboard - DisasterConnect</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .sos-btn-container {
+            text-align: center;
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+        .btn-sos {
+            background: var(--danger);
+            color: white;
+            font-size: 1.5rem;
+            padding: 20px 40px;
+            border-radius: 50px;
+            box-shadow: 0 0 15px var(--danger-glow);
+            animation: pulse-sos 2s infinite;
+            border: 2px solid white;
+            text-transform: uppercase;
+            font-weight: 800;
+            cursor: pointer;
+            width: 100%;
+        }
+        @keyframes pulse-sos {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 15px rgba(239, 68, 68, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+        .form-card {
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .weather-card {
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+        .weather-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-top: 12px;
+        }
+        .weather-temp {
+            font-size: 2.2rem;
+            font-weight: 700;
+        }
+        .weather-status {
+            color: var(--text-secondary);
+        }
+        .shelter-item {
+            background: rgba(31, 41, 55, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .shelter-details h4 {
+            font-size: 0.95rem;
+            margin-bottom: 2px;
+        }
+        .shelter-details p {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+        .shelter-beds {
+            font-weight: bold;
+            font-size: 0.85rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+        .toggle-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+            font-size: 0.9rem;
+        }
+        .toggle-container input {
+            width: auto;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fa-solid fa-house-shield"></i> DisasterConnect <span>Citizen</span>
+        </div>
+        <div class="nav-user">
+            <div class="nav-user-info">
+                <div class="nav-user-name" id="userName">Citizen Resident</div>
+                <div class="nav-user-role">Community Member</div>
+            </div>
+            <button class="btn btn-danger" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </button>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <!-- Main Workspace -->
+        <div class="main-grid" style="grid-template-columns: 1fr 1fr;">
+            
+            <!-- Left Side: Interactive Map & Shelters -->
+            <div style="display: flex; flex-direction: column; gap: 24px;">
+                <!-- Leaflet Interactive Map -->
+                <div class="glass-panel map-card" style="height: 480px;">
+                    <div class="map-header">
+                        <h2><i class="fa-solid fa-map-location-dot" style="color: var(--primary);"></i> Live Safety Map</h2>
+                    </div>
+                    <div id="map"></div>
+                </div>
+
+                <!-- Nearby Shelters -->
+                <div class="glass-panel" style="padding: 24px;">
+                    <h2><i class="fa-solid fa-house-medical" style="color: var(--success);"></i> Emergency Shelters</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 16px;">Locate safe shelters and check available beds in real-time.</p>
+                    <div id="shelterContainer">
+                        <p style="color: var(--text-secondary); text-align: center;">No shelters registered yet.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: SOS, Report & Weather -->
+            <div>
+                <!-- SOS Button Card -->
+                <div class="glass-panel sos-btn-container">
+                    <h3 style="margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--danger);"><i class="fa-solid fa-circle-radiation"></i> Life Safety Emergency</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 16px;">Triggering an SOS sends your GPS location to all local volunteers.</p>
+                    <button class="btn-sos" id="sosBtn">
+                        <i class="fa-solid fa-bell"></i> Send SOS
+                    </button>
+                </div>
+
+                <!-- Report Disaster Card -->
+                <div class="glass-panel form-card">
+                    <h2><i class="fa-solid fa-file-invoice" style="color: var(--primary);"></i> Report Incident</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 16px;">Provide incident details and your current location. AI classification is optional and requires a configured service.</p>
+                    
+                    <form id="reportForm">
+                        <div style="margin-bottom: 16px;">
+                            <label for="title">Incident Title</label>
+                            <input type="text" id="title" placeholder="e.g. Water Logging on Main St" required>
+                        </div>
+                        
+                        <div style="margin-bottom: 16px;">
+                            <label for="description">Incident Description</label>
+                            <textarea id="description" rows="3" placeholder="Describe depth of water, blockages, or details..." required></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div>
+                                <label for="type">Disaster Type</label>
+                                <select id="type">
+                                    <option value="Flood">Flood</option>
+                                    <option value="Earthquake">Earthquake</option>
+                                    <option value="Fire">Fire</option>
+                                    <option value="Cyclone">Cyclone</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="severity">Severity Level</label>
+                                <select id="severity">
+                                    <option value="Low">Low</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="High">High</option>
+                                    <option value="Critical">Critical</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 16px;">
+                            <label for="image">Upload Image (Optional)</label>
+                            <input type="file" id="image" accept="image/jpeg,image/png,image/webp,image/gif">
+                        </div>
+
+                        <div class="toggle-container">
+                            <input type="checkbox" id="aiAutoDetect" checked>
+                            <label for="aiAutoDetect" style="display:inline; margin:0; font-weight:600; color:var(--primary);">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Try AI classification if configured
+                            </label>
+                        </div>
+                        <p style="font-size:0.75rem;color:var(--text-secondary);margin-bottom:16px;">The uploaded image is sent to the configured AI service only when one is set up; otherwise your selected type and severity are used.</p>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fa-solid fa-paper-plane"></i> Submit Report
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Weather Card -->
+                <div class="glass-panel weather-card">
+                    <h2><i class="fa-solid fa-cloud-bolt" style="color: var(--warning);"></i> Live Weather Monitor</h2>
+                    <div class="weather-info">
+                        <div class="weather-temp" id="weatherTemp">--</div>
+                        <div>
+                            <div class="weather-status" id="weatherDesc">Weather feed not loaded</div>
+                            <div style="font-size:0.75rem; color: var(--text-secondary);" id="weatherAlert">Weather feed not loaded</div>
+                        </div>
+                    </div>
+                    <p style="font-size:0.75rem;color:var(--text-secondary);margin:12px 0;">Weather is provided by Open-Meteo. Loading it shares an approximate location (rounded to about 1 km) with that service. Follow official alerts for emergency guidance.</p>
+                    <button class="btn btn-primary" id="weatherBtn" type="button">Load local weather</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Socket.io JS -->
+    <script src="/socket.io/socket.io.js"></script>
+    <!-- Citizen Dashboard JS -->
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

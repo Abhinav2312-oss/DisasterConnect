@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - DisasterConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .admin-shell { max-width: 1440px; margin: 0 auto; padding: 28px 20px 60px; }
+        .admin-section { padding: 22px; margin-bottom: 24px; }
+        .admin-section h2 { margin-bottom: 16px; }
+        .admin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+        .admin-form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; align-items: end; }
+        .admin-table-wrap { overflow-x: auto; }
+        .admin-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+        .admin-table th, .admin-table td { padding: 12px; border-bottom: 1px solid var(--border-color); text-align: left; vertical-align: middle; }
+        .admin-table th { color: var(--text-secondary); font-size: .82rem; text-transform: uppercase; }
+        .admin-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+        .admin-actions .btn, .admin-form-grid .btn { padding: 8px 12px; font-size: .85rem; }
+        .admin-empty { padding: 18px; color: var(--text-secondary); text-align: center; }
+        .admin-notice { margin: 12px 0 20px; color: var(--warning); }
+        .admin-stat { padding: 18px; }
+        .admin-stat strong { display: block; font-size: 1.8rem; color: var(--primary); }
+        .admin-stat span { color: var(--text-secondary); }
+        @media (max-width: 640px) { .admin-shell { padding: 16px 12px 40px; } .admin-section { padding: 16px; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand"><i class="fa-solid fa-house-shield"></i> DisasterConnect <span>Admin</span></div>
+        <div class="nav-user">
+            <div class="nav-user-info">
+                <div class="nav-user-name" id="userName">Loading...</div>
+                <div class="nav-user-role">Administrator</div>
+            </div>
+            <a class="btn btn-primary" href="map.html"><i class="fa-solid fa-map"></i> Live map</a>
+            <button class="btn btn-danger" id="logoutBtn" type="button"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+    </nav>
+
+    <main class="admin-shell">
+        <p id="adminNotice" class="admin-notice" role="status" aria-live="polite"></p>
+        <section id="stats" class="admin-grid" aria-label="Platform statistics"></section>
+
+        <section class="glass-panel admin-section">
+            <h2><i class="fa-solid fa-triangle-exclamation"></i> Incident reports</h2>
+            <div id="reports" class="admin-grid"></div>
+        </section>
+
+        <section class="glass-panel admin-section">
+            <h2><i class="fa-solid fa-user-shield"></i> Volunteer approvals</h2>
+            <div id="volunteers" class="admin-grid"></div>
+        </section>
+
+        <section class="glass-panel admin-section">
+            <h2><i class="fa-solid fa-truck-medical"></i> SOS missions</h2>
+            <div id="missions" class="admin-grid"></div>
+        </section>
+
+        <section class="glass-panel admin-section">
+            <h2><i class="fa-solid fa-boxes-stacked"></i> Resource inventory</h2>
+            <form id="resourceForm" class="admin-form-grid">
+                <input id="resourceId" type="hidden">
+                <div><label for="resourceName">Resource</label><input id="resourceName" required maxlength="100"></div>
+                <div><label for="resourceQuantity">Quantity</label><input id="resourceQuantity" type="number" min="0" step="any" required></div>
+                <div><label for="resourceUnit">Unit</label><input id="resourceUnit" maxlength="40" placeholder="boxes, litres, kits"></div>
+                <button class="btn btn-primary" id="resourceSubmit" type="submit">Add resource</button>
+                <button class="btn" id="resourceCancel" type="button" hidden>Cancel edit</button>
+            </form>
+            <div id="resources" class="admin-table-wrap" style="margin-top:18px;"></div>
+        </section>
+
+        <section class="glass-panel admin-section">
+            <h2><i class="fa-solid fa-house-medical"></i> Emergency shelters</h2>
+            <form id="shelterForm" class="admin-form-grid">
+                <input id="shelterId" type="hidden">
+                <div><label for="shelterName">Shelter name</label><input id="shelterName" required maxlength="120"></div>
+                <div><label for="shelterCapacity">Total capacity</label><input id="shelterCapacity" type="number" min="0" step="1" required></div>
+                <div><label for="shelterBeds">Available beds</label><input id="shelterBeds" type="number" min="0" step="1" required></div>
+                <div><label for="shelterLatitude">Latitude</label><input id="shelterLatitude" type="number" min="-90" max="90" step="any" required></div>
+                <div><label for="shelterLongitude">Longitude</label><input id="shelterLongitude" type="number" min="-180" max="180" step="any" required></div>
+                <div><label for="shelterContact">Contact</label><input id="shelterContact" maxlength="80"></div>
+                <button class="btn btn-primary" id="shelterSubmit" type="submit">Add shelter</button>
+                <button class="btn" id="shelterCancel" type="button" hidden>Cancel edit</button>
+            </form>
+            <div id="shelters" class="admin-table-wrap" style="margin-top:18px;"></div>
+        </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

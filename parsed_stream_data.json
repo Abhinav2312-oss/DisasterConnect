@@ -1,0 +1,6886 @@
+[
+  {
+    "_1": 2,
+    "_3": -5,
+    "_4": -5
+  },
+  "loaderData",
+  {
+    "_5": 6,
+    "_7": 8
+  },
+  "actionData",
+  "errors",
+  "root",
+  {
+    "_1717": 1718,
+    "_1719": 26,
+    "_1720": 14,
+    "_1721": 14,
+    "_1722": 14,
+    "_1723": 14,
+    "_1724": 14,
+    "_1725": 14,
+    "_1726": 1727
+  },
+  "routes/share.$shareId.($action)",
+  {
+    "_9": 10,
+    "_11": 12,
+    "_13": 14,
+    "_15": 16
+  },
+  "sharedConversationId",
+  "6a300774-a3a4-83e8-8d99-b4e0a3a28fb0",
+  "serverResponse",
+  {
+    "_31": 32,
+    "_32": 33
+  },
+  "moderationMode",
+  false,
+  "meta",
+  {
+    "_17": 18,
+    "_19": 20,
+    "_21": 22,
+    "_23": 24,
+    "_25": 26,
+    "_27": 26,
+    "_28": 14,
+    "_29": 14,
+    "_30": -5
+  },
+  "pageTitle",
+  "Branch · Branch · Branch · Full-Stack Hackathon Projects",
+  "ogTitle",
+  "Check out this chat",
+  "ogDescription",
+  "Here's a chat someone thought you'd want to see.",
+  "imageSrc",
+  "https://cdn.openai.com/chatgpt/share-og.png",
+  "isBetterMetatagsEnabled",
+  true,
+  "hasStoredOgCopy",
+  "hasTitleOgImageVariant",
+  "hasImagegenConversationOgImageVariant",
+  "ogImageQueryParam",
+  "type",
+  "data",
+  {
+    "_34": 18,
+    "_35": 36,
+    "_37": 38,
+    "_39": 40,
+    "_41": 10,
+    "_42": 14,
+    "_43": 44,
+    "_45": 46,
+    "_47": 48,
+    "_49": 50,
+    "_51": 14,
+    "_52": 14,
+    "_53": 54,
+    "_55": 56,
+    "_57": 14,
+    "_58": 14,
+    "_59": 60,
+    "_61": 62,
+    "_63": 20,
+    "_64": 22,
+    "_65": 26,
+    "_66": 67,
+    "_68": 14,
+    "_69": 62,
+    "_70": 71,
+    "_72": 73,
+    "_74": 75,
+    "_76": 14,
+    "_77": 26,
+    "_78": 79,
+    "_80": 81,
+    "_82": 14,
+    "_83": 14
+  },
+  "title",
+  "create_time",
+  1781532532.661457,
+  "update_time",
+  1781532534.30452,
+  "moderation_results",
+  [],
+  "conversation_id",
+  "is_archived",
+  "safe_urls",
+  [
+    1709,
+    1710,
+    1711,
+    1712,
+    1713,
+    1714,
+    1715,
+    1716
+  ],
+  "blocked_urls",
+  [],
+  "default_model_slug",
+  "auto",
+  "disabled_tool_ids",
+  [],
+  "is_temporary_chat",
+  "is_do_not_remember",
+  "memory_scope",
+  "global_enabled",
+  "context_scopes",
+  [
+    1708
+  ],
+  "sugar_item_visible",
+  "is_study_mode",
+  "mapping",
+  {
+    "_1109": 1117,
+    "_1101": 1118,
+    "_1092": 1119,
+    "_1078": 1120,
+    "_1070": 1121,
+    "_1053": 1122,
+    "_1044": 1123,
+    "_1030": 1124,
+    "_1021": 1125,
+    "_1013": 1126,
+    "_1004": 1127,
+    "_995": 1128,
+    "_945": 1129,
+    "_936": 1130,
+    "_922": 1131,
+    "_914": 1132,
+    "_896": 1133,
+    "_882": 1134,
+    "_874": 1135,
+    "_827": 1136,
+    "_818": 1137,
+    "_804": 1138,
+    "_796": 1139,
+    "_735": 1140,
+    "_721": 1141,
+    "_712": 1142,
+    "_704": 1143,
+    "_648": 1144,
+    "_634": 1145,
+    "_584": 1146,
+    "_570": 1147,
+    "_556": 1148,
+    "_544": 1149,
+    "_495": 1150,
+    "_481": 1151,
+    "_413": 1152,
+    "_399": 1153,
+    "_381": 1154,
+    "_362": 1155,
+    "_144": 1156,
+    "_62": 1157
+  },
+  "current_node",
+  "170e4902-1c05-4c33-955f-d3e2ee0aeaf9",
+  "og_title",
+  "og_description",
+  "is_public",
+  "linear_conversation",
+  [
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "has_user_editable_context",
+  "highlighted_message_id",
+  "continue_conversation_url",
+  "https://chatgpt.com/share/6a300774-a3a4-83e8-8d99-b4e0a3a28fb0/continue",
+  "model",
+  {
+    "_89": 90,
+    "_91": 92,
+    "_34": 93,
+    "_94": 95,
+    "_96": 97
+  },
+  "moderation_state",
+  {
+    "_84": 14,
+    "_85": 14,
+    "_86": 14,
+    "_87": 14,
+    "_88": 14
+  },
+  "is_indexable",
+  "is_better_metatags_enabled",
+  "backing_conversation_id",
+  "6a1ae8ea-18cc-8321-930b-2e0ac9bf2deb",
+  "og_image_variant",
+  "control",
+  "is_potion_share",
+  "citron_only",
+  "has_been_moderated",
+  "has_been_blocked",
+  "has_been_accepted",
+  "has_been_auto_blocked",
+  "has_been_auto_moderated",
+  "slug",
+  "gpt-5-5",
+  "max_tokens",
+  34834,
+  "GPT-5.5",
+  "description",
+  "Our latest and most advanced model",
+  "tags",
+  [
+    98
+  ],
+  "history_off_approved",
+  {
+    "_140": 1109,
+    "_145": 1116
+  },
+  {
+    "_140": 1101,
+    "_141": 1108,
+    "_143": 1109,
+    "_145": 1110
+  },
+  {
+    "_140": 1092,
+    "_141": 1100,
+    "_143": 1101,
+    "_145": 1102
+  },
+  {
+    "_140": 1078,
+    "_141": 1091,
+    "_143": 1092,
+    "_145": 1093
+  },
+  {
+    "_140": 1070,
+    "_141": 1077,
+    "_143": 1078,
+    "_145": 1079
+  },
+  {
+    "_140": 1053,
+    "_141": 1069,
+    "_143": 1070,
+    "_145": 1071
+  },
+  {
+    "_140": 1044,
+    "_141": 1052,
+    "_143": 1053,
+    "_145": 1054
+  },
+  {
+    "_140": 1030,
+    "_141": 1043,
+    "_143": 1044,
+    "_145": 1045
+  },
+  {
+    "_140": 1021,
+    "_141": 1029,
+    "_143": 1030,
+    "_145": 1031
+  },
+  {
+    "_140": 1013,
+    "_141": 1020,
+    "_143": 1021,
+    "_145": 1022
+  },
+  {
+    "_140": 1004,
+    "_141": 1012,
+    "_143": 1013,
+    "_145": 1014
+  },
+  {
+    "_140": 995,
+    "_141": 1003,
+    "_143": 1004,
+    "_145": 1005
+  },
+  {
+    "_140": 945,
+    "_141": 994,
+    "_143": 995,
+    "_145": 996
+  },
+  {
+    "_140": 936,
+    "_141": 944,
+    "_143": 945,
+    "_145": 946
+  },
+  {
+    "_140": 922,
+    "_141": 935,
+    "_143": 936,
+    "_145": 937
+  },
+  {
+    "_140": 914,
+    "_141": 921,
+    "_143": 922,
+    "_145": 923
+  },
+  {
+    "_140": 896,
+    "_141": 913,
+    "_143": 914,
+    "_145": 915
+  },
+  {
+    "_140": 882,
+    "_141": 895,
+    "_143": 896,
+    "_145": 897
+  },
+  {
+    "_140": 874,
+    "_141": 881,
+    "_143": 882,
+    "_145": 883
+  },
+  {
+    "_140": 827,
+    "_141": 873,
+    "_143": 874,
+    "_145": 875
+  },
+  {
+    "_140": 818,
+    "_141": 826,
+    "_143": 827,
+    "_145": 828
+  },
+  {
+    "_140": 804,
+    "_141": 817,
+    "_143": 818,
+    "_145": 819
+  },
+  {
+    "_140": 796,
+    "_141": 803,
+    "_143": 804,
+    "_145": 805
+  },
+  {
+    "_140": 735,
+    "_141": 795,
+    "_143": 796,
+    "_145": 797
+  },
+  {
+    "_140": 721,
+    "_141": 734,
+    "_143": 735,
+    "_145": 736
+  },
+  {
+    "_140": 712,
+    "_141": 720,
+    "_143": 721,
+    "_145": 722
+  },
+  {
+    "_140": 704,
+    "_141": 711,
+    "_143": 712,
+    "_145": 713
+  },
+  {
+    "_140": 648,
+    "_141": 703,
+    "_143": 704,
+    "_145": 705
+  },
+  {
+    "_140": 634,
+    "_141": 647,
+    "_143": 648,
+    "_145": 649
+  },
+  {
+    "_140": 584,
+    "_141": 633,
+    "_143": 634,
+    "_145": 635
+  },
+  {
+    "_140": 570,
+    "_141": 583,
+    "_143": 584,
+    "_145": 585
+  },
+  {
+    "_140": 556,
+    "_141": 569,
+    "_143": 570,
+    "_145": 571
+  },
+  {
+    "_140": 544,
+    "_141": 555,
+    "_143": 556,
+    "_145": 557
+  },
+  {
+    "_140": 495,
+    "_141": 543,
+    "_143": 544,
+    "_145": 545
+  },
+  {
+    "_140": 481,
+    "_141": 494,
+    "_143": 495,
+    "_145": 496
+  },
+  {
+    "_140": 413,
+    "_141": 480,
+    "_143": 481,
+    "_145": 482
+  },
+  {
+    "_140": 399,
+    "_141": 412,
+    "_143": 413,
+    "_145": 414
+  },
+  {
+    "_140": 381,
+    "_141": 398,
+    "_143": 399,
+    "_145": 400
+  },
+  {
+    "_140": 362,
+    "_141": 380,
+    "_143": 381,
+    "_145": 382
+  },
+  {
+    "_140": 144,
+    "_141": 361,
+    "_143": 362,
+    "_145": 363
+  },
+  {
+    "_140": 62,
+    "_141": 142,
+    "_143": 144,
+    "_145": 146
+  },
+  "id",
+  "message",
+  {
+    "_140": 62,
+    "_147": 148,
+    "_35": 149,
+    "_37": 150,
+    "_151": 152,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 159,
+    "_160": 161,
+    "_162": 163
+  },
+  "parent",
+  "af6f2276-3d3a-4996-a6b3-04c2803cfa16",
+  "children",
+  [],
+  "author",
+  {
+    "_358": 359,
+    "_158": 360
+  },
+  1780767869.192926,
+  1780767902.56251,
+  "content",
+  {
+    "_353": 354,
+    "_355": 356
+  },
+  "status",
+  "finished_successfully",
+  "end_turn",
+  "weight",
+  1,
+  "metadata",
+  {
+    "_164": 165,
+    "_166": 26,
+    "_167": 168,
+    "_169": 170,
+    "_171": 172,
+    "_173": 90,
+    "_174": 175,
+    "_176": 177,
+    "_178": 179,
+    "_180": 181,
+    "_182": 183,
+    "_184": 185,
+    "_186": 185,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 144,
+    "_190": 10
+  },
+  "recipient",
+  "all",
+  "channel",
+  "final",
+  "finish_details",
+  {
+    "_31": 349,
+    "_350": 351
+  },
+  "is_complete",
+  "citations",
+  [],
+  "content_references",
+  [
+    270,
+    271,
+    272,
+    273,
+    274
+  ],
+  "story_events",
+  [],
+  "resolved_model_slug",
+  "code_blocks",
+  {
+    "_192": 193,
+    "_194": 195,
+    "_196": 197,
+    "_198": 199,
+    "_200": 201,
+    "_202": 203,
+    "_204": 205,
+    "_206": 207,
+    "_208": 209,
+    "_210": 211,
+    "_212": 213,
+    "_214": 215,
+    "_216": 217,
+    "_218": 219,
+    "_220": 221,
+    "_222": 223,
+    "_224": 225,
+    "_226": 227,
+    "_228": 229,
+    "_230": 231,
+    "_232": 233,
+    "_234": 235,
+    "_236": 237,
+    "_238": 239,
+    "_240": 241
+  },
+  "search_result_groups",
+  [],
+  "available_steer_turn_actions",
+  [
+    191
+  ],
+  "request_id",
+  "f102def1-2765-490c-bc29-2b93c091d4c7",
+  "message_type",
+  "next",
+  "turn_exchange_id",
+  "b20cc57d-671f-406c-8904-33d53555ca70",
+  "working_turn_id",
+  "model_slug",
+  "can_save",
+  "parent_id",
+  "shared_conversation_id",
+  "answer_now",
+  "0",
+  {
+    "_140": 269,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "1",
+  {
+    "_140": 268,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "2",
+  {
+    "_140": 267,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "3",
+  {
+    "_140": 266,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "4",
+  {
+    "_140": 265,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "5",
+  {
+    "_140": 264,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "6",
+  {
+    "_140": 263,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "7",
+  {
+    "_140": 262,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "8",
+  {
+    "_140": 261,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "9",
+  {
+    "_140": 260,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "10",
+  {
+    "_140": 259,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "11",
+  {
+    "_140": 258,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "12",
+  {
+    "_140": 257,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "13",
+  {
+    "_140": 256,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "14",
+  {
+    "_140": 255,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "15",
+  {
+    "_140": 254,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "16",
+  {
+    "_140": 253,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "17",
+  {
+    "_140": 252,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "18",
+  {
+    "_140": 251,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "19",
+  {
+    "_140": 250,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "20",
+  {
+    "_140": 249,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "21",
+  {
+    "_140": 248,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "22",
+  {
+    "_140": 247,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "23",
+  {
+    "_140": 246,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "24",
+  {
+    "_140": 242,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "hl8j8s",
+  "edited",
+  "previewable",
+  "preview_language",
+  "3893y2",
+  "bozlyl",
+  "j4v8yp",
+  "v1opv7",
+  "0wjn48",
+  "rctvi3",
+  "n0njrz",
+  "38xwbp",
+  "l5lvqc",
+  "hb2dts",
+  "9jgjdk",
+  "eccf02",
+  "nzukck",
+  "55bs8d",
+  "a1wkp4",
+  "h6sicm",
+  "1f97mv",
+  "o6yktm",
+  "ggj1ja",
+  "70sxa8",
+  "esqeds",
+  "dlvoa1",
+  "pjla0y",
+  "81mv3n",
+  {
+    "_275": 338,
+    "_277": -5,
+    "_278": 339,
+    "_280": 340,
+    "_43": 341,
+    "_283": 342,
+    "_285": 343,
+    "_287": 343,
+    "_31": 288,
+    "_34": 344,
+    "_290": 345,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 327,
+    "_277": -5,
+    "_278": 328,
+    "_280": 329,
+    "_43": 330,
+    "_283": 331,
+    "_285": 332,
+    "_287": 332,
+    "_31": 288,
+    "_34": 333,
+    "_290": 334,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 316,
+    "_277": -5,
+    "_278": 317,
+    "_280": 318,
+    "_43": 319,
+    "_283": 320,
+    "_285": 321,
+    "_287": 321,
+    "_31": 288,
+    "_34": 322,
+    "_290": 323,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 305,
+    "_277": -5,
+    "_278": 306,
+    "_280": 307,
+    "_43": 308,
+    "_283": 309,
+    "_285": 310,
+    "_287": 310,
+    "_31": 288,
+    "_34": 311,
+    "_290": 312,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 276,
+    "_277": -5,
+    "_278": 279,
+    "_280": 281,
+    "_43": 282,
+    "_283": 284,
+    "_285": 286,
+    "_287": 286,
+    "_31": 288,
+    "_34": 289,
+    "_290": 291,
+    "_292": -5,
+    "_293": -5
+  },
+  "matched_text",
+  "urlMongoDB Atlashttps://www.mongodb.com/atlas",
+  "prefix",
+  "start_idx",
+  4866,
+  "end_idx",
+  4915,
+  [],
+  "refs",
+  [],
+  "alt",
+  "[MongoDB Atlas](https://www.mongodb.com/atlas?utm_source=chatgpt.com)",
+  "prompt_text",
+  "url",
+  "MongoDB Atlas",
+  "item",
+  {
+    "_34": 289,
+    "_288": 294,
+    "_295": 296,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 302,
+    "_303": -5,
+    "_304": -5
+  },
+  "layout",
+  "logo",
+  "https://www.mongodb.com/atlas?utm_source=chatgpt.com",
+  "attribution",
+  "mongodb.com",
+  "pub_date",
+  "snippet",
+  "attribution_segments",
+  "supporting_websites",
+  "result_source",
+  [],
+  "hue",
+  "attributions",
+  "urlRenderhttps://render.com/",
+  4807,
+  4839,
+  [],
+  [],
+  "[Render](https://render.com/?utm_source=chatgpt.com)",
+  "Render",
+  {
+    "_34": 311,
+    "_288": 313,
+    "_295": 314,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 315,
+    "_303": -5,
+    "_304": -5
+  },
+  "https://render.com/?utm_source=chatgpt.com",
+  "render.com",
+  [],
+  "urlVercelhttps://vercel.com/",
+  4743,
+  4775,
+  [],
+  [],
+  "[Vercel](https://vercel.com/?utm_source=chatgpt.com)",
+  "Vercel",
+  {
+    "_34": 322,
+    "_288": 324,
+    "_295": 325,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 326,
+    "_303": -5,
+    "_304": -5
+  },
+  "https://vercel.com/?utm_source=chatgpt.com",
+  "vercel.com",
+  [],
+  "urlNetlifyhttps://www.netlify.com/",
+  4699,
+  4737,
+  [],
+  [],
+  "[Netlify](https://www.netlify.com/?utm_source=chatgpt.com)",
+  "Netlify",
+  {
+    "_34": 333,
+    "_288": 335,
+    "_295": 336,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 337,
+    "_303": -5,
+    "_304": -5
+  },
+  "https://www.netlify.com/?utm_source=chatgpt.com",
+  "netlify.com",
+  [],
+  "urlOpenWeatherMap APIhttps://openweathermap.org/api",
+  3257,
+  3312,
+  [],
+  [],
+  "[OpenWeatherMap API](https://openweathermap.org/api?utm_source=chatgpt.com)",
+  "OpenWeatherMap API",
+  {
+    "_34": 344,
+    "_288": 346,
+    "_295": 347,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 348,
+    "_303": -5,
+    "_304": -5
+  },
+  "https://openweathermap.org/api?utm_source=chatgpt.com",
+  "openweathermap.org",
+  [],
+  "stop",
+  "stop_tokens",
+  [
+    352
+  ],
+  200002,
+  "content_type",
+  "text",
+  "parts",
+  [
+    357
+  ],
+  "Excellent. **Phase 6** is where you stop having a \"college project\" and start having something that resembles a production-ready platform.\n\n# Phase 6: AI + Production Features\n\n---\n\n# Module 1: AI Disaster Image Classification\n\n## Goal\n\nUser uploads an image:\n\n```text\nFlood Image\n```\n\nAI predicts:\n\n```text\nDisaster Type: Flood\nConfidence: 94%\n```\n\n---\n\n## Architecture\n\n```text\nFrontend\n    ↓\nNode.js Backend\n    ↓\nPython AI Service\n    ↓\nTensorFlow Model\n    ↓\nPrediction Result\n```\n\n---\n\n## Create AI Service\n\n```text\nDisasterConnect/\n\nbackend/\n\nai-service/\n\n    app.py\n\n    model.h5\n\n    requirements.txt\n```\n\n---\n\n## Install Python Libraries\n\n```bash\npip install tensorflow\npip install flask\npip install pillow\npip install numpy\n```\n\n---\n\n## Flask API\n\n### app.py\n\n```python\nfrom flask import Flask, request, jsonify\nfrom PIL import Image\nimport numpy as np\nimport tensorflow as tf\n\napp = Flask(__name__)\n\nmodel = tf.keras.models.load_model(\"model.h5\")\n\nclasses = [\n    \"Flood\",\n    \"Fire\",\n    \"Cyclone\",\n    \"Earthquake\"\n]\n\n@app.route(\"/predict\", methods=[\"POST\"])\ndef predict():\n\n    image = Image.open(\n        request.files[\"image\"]\n    )\n\n    image = image.resize((224,224))\n\n    image = np.array(image)\n\n    image = image / 255.0\n\n    image = np.expand_dims(image, axis=0)\n\n    prediction = model.predict(image)\n\n    class_index = np.argmax(prediction)\n\n    return jsonify({\n\n        \"prediction\":\n        classes[class_index],\n\n        \"confidence\":\n        float(\n            np.max(prediction)\n        )\n\n    })\n\napp.run(port=8000)\n```\n\n---\n\n# Node.js → AI Integration\n\nInstall:\n\n```bash\nnpm install form-data axios\n```\n\nSince you're using vanilla JS on the frontend, Axios is fine **on the backend only**.\n\n---\n\n### AI Route\n\n```javascript\nconst axios = require(\"axios\");\nconst FormData = require(\"form-data\");\nconst fs = require(\"fs\");\n\nconst form = new FormData();\n\nform.append(\n\"image\",\nfs.createReadStream(req.file.path)\n);\n\nconst prediction =\nawait axios.post(\n\"http://localhost:8000/predict\",\nform,\n{\nheaders:form.getHeaders()\n}\n);\n```\n\nStore prediction inside disaster report.\n\n---\n\n# Module 2: Severity Prediction\n\nAI predicts:\n\n```text\nLow\nMedium\nHigh\n```\n\nBased on:\n\n- Disaster Type\n- Number of Reports\n- Weather Conditions\n- Area Population\n\nExample:\n\n```javascript\n{\ntype:\"Flood\",\nreports:150,\nrainfall:320\n}\n```\n\nOutput:\n\n```text\nHigh Severity\n```\n\n---\n\n# Module 3: Resource Recommendation Engine\n\nWhen disaster is reported:\n\n```text\nFlood\nSeverity: High\nAffected: 500\n```\n\nSystem recommends:\n\n```text\nFood Packets: 1000\nWater Bottles: 2000\nBlankets: 500\nBoats: 20\nVolunteers: 50\n```\n\n---\n\n### Rule Engine Example\n\n```javascript\nif(type===\"Flood\"){\n\nrecommendations = {\n\nfood:1000,\nwater:2000,\nboats:20\n\n};\n\n}\n```\n\n---\n\n# Module 4: Email Notifications\n\nInstall:\n\n```bash\nnpm install nodemailer\n```\n\n---\n\n## Email Service\n\n```javascript\nconst nodemailer =\nrequire(\"nodemailer\");\n\nconst transporter =\nnodemailer.createTransport({\n\nservice:\"gmail\",\n\nauth:{\n\nuser:process.env.EMAIL,\n\npass:process.env.PASSWORD\n\n}\n\n});\n```\n\n---\n\n### Send Email\n\n```javascript\nawait transporter.sendMail({\n\nto:user.email,\n\nsubject:\"Emergency Alert\",\n\ntext:\"A disaster has been reported in your area.\"\n\n});\n```\n\n---\n\n# Module 5: Weather Alerts\n\nUse:\n\nurlOpenWeatherMap APIhttps://openweathermap.org/api\n\nMonitor:\n\n- Cyclones\n- Heavy Rain\n- Flood Risk\n- Heat Waves\n\nStore alerts in MongoDB.\n\n---\n\n# Module 6: Cloudinary Storage\n\nInstead of storing images locally.\n\nInstall:\n\n```bash\nnpm install cloudinary\nnpm install multer-storage-cloudinary\n```\n\n---\n\n## Benefits\n\n✅ Faster loading\n\n✅ CDN delivery\n\n✅ Unlimited scalability\n\n✅ Production ready\n\n---\n\n# Module 7: Role-Based Access Control\n\nCreate middleware:\n\n### adminMiddleware.js\n\n```javascript\nmodule.exports = (req,res,next)=>{\n\nif(req.user.role !== \"admin\"){\n\nreturn res.status(403).json({\n\nmessage:\"Access Denied\"\n\n});\n\n}\n\nnext();\n\n};\n```\n\n---\n\nProtect routes:\n\n```javascript\nrouter.post(\n\n\"/resource\",\n\nauth,\n\nadminMiddleware,\n\naddResource\n\n);\n```\n\n---\n\n# Module 8: Rate Limiting\n\nProtect APIs from spam.\n\nInstall:\n\n```bash\nnpm install express-rate-limit\n```\n\n---\n\n```javascript\nconst rateLimit =\nrequire(\"express-rate-limit\");\n\nconst limiter =\nrateLimit({\n\nwindowMs:15*60*1000,\n\nmax:100\n\n});\n\napp.use(limiter);\n```\n\n---\n\n# Module 9: Security Hardening\n\nInstall:\n\n```bash\nnpm install helmet\n```\n\n---\n\n```javascript\nconst helmet =\nrequire(\"helmet\");\n\napp.use(helmet());\n```\n\n---\n\n# Module 10: Logging System\n\n### Log Collection\n\n```javascript\n{\naction:\"SOS Created\",\n\nuser:\"Citizen\",\n\ntime:new Date()\n}\n```\n\nUseful for:\n\n- Tracking incidents\n- Admin monitoring\n- Audit trails\n\n---\n\n# Module 11: Deployment\n\n### Frontend\n\nDeploy on:\n\nurlNetlifyhttps://www.netlify.com/\n\nor\n\nurlVercelhttps://vercel.com/\n\n---\n\n### Backend\n\nDeploy on:\n\nurlRenderhttps://render.com/\n\n---\n\n### Database\n\nUse:\n\nurlMongoDB Atlashttps://www.mongodb.com/atlas\n\n---\n\n# Final Resume Tech Stack\n\n### Frontend\n- HTML\n- CSS\n- JavaScript\n- Leaflet.js\n- Socket.io Client\n\n### Backend\n- Node.js\n- Express.js\n- Socket.io\n- JWT\n- Multer\n\n### Database\n- MongoDB Atlas\n\n### AI\n- Python\n- TensorFlow\n- OpenCV\n- Flask\n\n### Cloud\n- Cloudinary\n- Render\n- Netlify\n\n---\n\n# Final Resume Project Title\n\n**DisasterConnect: AI-Powered Real-Time Disaster Management and Emergency Response Platform**\n\n### Resume Description\n\n> Designed and developed a full-stack disaster response platform featuring real-time SOS alerts, geolocation tracking, volunteer coordination, disaster reporting, shelter and resource management, live mapping, AI-powered disaster image classification, weather-based alerts, email notifications, and role-based access control using HTML, CSS, JavaScript, Node.js, Express, MongoDB, Socket.io, TensorFlow, and Flask.\n\nThis project demonstrates:\n- Full-Stack Development\n- Real-Time Systems\n- Geospatial Applications\n- Authentication & Security\n- Database Design\n- AI/ML Integration\n- Cloud Deployment\n\nIt's substantial enough to be the flagship project on your final-year resume.",
+  "role",
+  "assistant",
+  {},
+  {
+    "_140": 144,
+    "_147": 364,
+    "_35": 365,
+    "_37": 366,
+    "_151": 367,
+    "_153": 154,
+    "_156": 157,
+    "_158": 368,
+    "_160": 161
+  },
+  "49059a68-76e6-404f-bfb4-c57cabee5375",
+  [
+    62
+  ],
+  {
+    "_358": 378,
+    "_158": 379
+  },
+  1780767867.362,
+  1780767900.152926,
+  {
+    "_353": 354,
+    "_355": 376
+  },
+  {
+    "_369": 370,
+    "_371": 372,
+    "_180": 181,
+    "_373": -5,
+    "_184": 185,
+    "_186": 185,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  "selected_github_repos",
+  [],
+  "serialization_metadata",
+  {
+    "_374": 375
+  },
+  "message_source",
+  "custom_symbol_offsets",
+  [],
+  [
+    377
+  ],
+  "phase 6",
+  "user",
+  {},
+  {
+    "_140": 362,
+    "_147": 383,
+    "_35": 384,
+    "_37": 385,
+    "_151": 386,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 387,
+    "_160": 161,
+    "_162": 163
+  },
+  "d3bde2d6-a354-4016-8748-7736781be2b0",
+  [
+    144
+  ],
+  {
+    "_358": 359,
+    "_158": 397
+  },
+  1780767824.976819,
+  1780929899.977783,
+  {
+    "_353": 354,
+    "_355": 395
+  },
+  {
+    "_167": 388,
+    "_169": 389,
+    "_171": 390,
+    "_173": 90,
+    "_176": 391,
+    "_178": 392,
+    "_180": 393,
+    "_182": 183,
+    "_184": 394,
+    "_186": 394,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 381,
+    "_190": 10
+  },
+  [],
+  [],
+  [],
+  [],
+  [
+    191
+  ],
+  "abbc885c-510c-46a1-9682-93c612bdc65c",
+  "5e480cd3-ae0c-4b2d-b0ee-9727d1ab161d",
+  [
+    396
+  ],
+  "Excellent. Phase 5 transforms **DisasterConnect** from a reporting app into a **Disaster Response Command Center**.\n\n# Phase 5: Admin Control Center\n\n## What We'll Build\n\n### Resource Management\n- Food inventory\n- Water inventory\n- Medicines\n- Blankets\n- Rescue Boats\n- Ambulances\n\n### Shelter Management\n- Add shelters\n- Update shelter capacity\n- Delete shelters\n\n### Volunteer Management\n- View volunteers\n- Approve volunteers\n- Track volunteer status\n\n### Mission Assignment\n- Assign volunteers to SOS requests\n- Track mission progress\n\n### Analytics Dashboard\n- Total disasters\n- Active SOS\n- Available volunteers\n- Resource stock\n- Shelter occupancy\n\n---\n\n# Step 1: Create Resource Model\n\n### `models/Resource.js`\n\n```javascript\nconst mongoose = require(\"mongoose\");\n\nconst resourceSchema = new mongoose.Schema({\n\n    name:{\n        type:String,\n        required:true\n    },\n\n    quantity:{\n        type:Number,\n        default:0\n    },\n\n    unit:{\n        type:String\n    }\n\n},{\n    timestamps:true\n});\n\nmodule.exports =\nmongoose.model(\n    \"Resource\",\n    resourceSchema\n);\n```\n\n---\n\n# Step 2: Resource Controller\n\n### `controllers/resourceController.js`\n\n```javascript\nconst Resource =\nrequire(\"../models/Resource\");\n\nexports.addResource =\nasync(req,res)=>{\n\n    try{\n\n        const resource =\n        await Resource.create(req.body);\n\n        res.status(201).json(resource);\n\n    }\n    catch(error){\n\n        res.status(500).json({\n            message:error.message\n        });\n\n    }\n\n};\n\nexports.getResources =\nasync(req,res)=>{\n\n    const resources =\n    await Resource.find();\n\n    res.json(resources);\n\n};\n\nexports.updateResource =\nasync(req,res)=>{\n\n    const resource =\n    await Resource.findByIdAndUpdate(\n\n        req.params.id,\n\n        req.body,\n\n        {new:true}\n\n    );\n\n    res.json(resource);\n\n};\n```\n\n---\n\n# Step 3: Resource Routes\n\n### `routes/resourceRoutes.js`\n\n```javascript\nconst express = require(\"express\");\n\nconst router = express.Router();\n\nconst {\n\naddResource,\ngetResources,\nupdateResource\n\n}\n=\nrequire(\"../controllers/resourceController\");\n\nrouter.post(\"/\",addResource);\n\nrouter.get(\"/\",getResources);\n\nrouter.put(\"/:id\",updateResource);\n\nmodule.exports = router;\n```\n\n---\n\n# Step 4: Mount Routes\n\n### server.js\n\n```javascript\nconst resourceRoutes =\nrequire(\"./routes/resourceRoutes\");\n\napp.use(\n\"/api/resources\",\nresourceRoutes\n);\n```\n\n---\n\n# Step 5: Create Admin Dashboard\n\n### `admin.html`\n\n```html\n<h1>Admin Dashboard</h1>\n\n<div id=\"stats\"></div>\n\n<hr>\n\n<h2>Resources</h2>\n\n<div id=\"resources\"></div>\n\n<hr>\n\n<h2>Volunteers</h2>\n\n<div id=\"volunteers\"></div>\n\n<hr>\n\n<h2>SOS Requests</h2>\n\n<div id=\"missions\"></div>\n\n<script src=\"js/admin.js\"></script>\n```\n\n---\n\n# Step 6: Dashboard Statistics API\n\n### `controllers/adminController.js`\n\n```javascript\nconst User =\nrequire(\"../models/User\");\n\nconst Disaster =\nrequire(\"../models/Disaster\");\n\nconst SOS =\nrequire(\"../models/SOS\");\n\nexports.dashboardStats =\nasync(req,res)=>{\n\n    const users =\n    await User.countDocuments();\n\n    const disasters =\n    await Disaster.countDocuments();\n\n    const sos =\n    await SOS.countDocuments({\n        status:\"Pending\"\n    });\n\n    res.json({\n\n        users,\n        disasters,\n        sos\n\n    });\n\n};\n```\n\n---\n\n# Step 7: Dashboard Route\n\n### `routes/adminRoutes.js`\n\n```javascript\nrouter.get(\n\"/stats\",\ndashboardStats\n);\n```\n\nMount:\n\n```javascript\napp.use(\n\"/api/admin\",\nadminRoutes\n);\n```\n\n---\n\n# Step 8: Load Statistics\n\n### `admin.js`\n\n```javascript\nasync function loadStats(){\n\nconst res =\nawait fetch(\n\"http://localhost:5000/api/admin/stats\"\n);\n\nconst data =\nawait res.json();\n\ndocument\n.getElementById(\"stats\")\n.innerHTML = `\n\n<h3>\nUsers :\n${data.users}\n</h3>\n\n<h3>\nDisasters :\n${data.disasters}\n</h3>\n\n<h3>\nActive SOS :\n${data.sos}\n</h3>\n\n`;\n\n}\n\nloadStats();\n```\n\n---\n\n# Step 9: Volunteer Management\n\nAdd to User model:\n\n```javascript\napproved:{\n    type:Boolean,\n    default:false\n}\n```\n\n---\n\nAdmin approves volunteer:\n\n```javascript\nawait User.findByIdAndUpdate(\n\nid,\n\n{\napproved:true\n}\n\n);\n```\n\n---\n\nDisplay:\n\n```html\nApprove Volunteer\n```\n\nbutton.\n\n---\n\n# Step 10: Mission Assignment\n\nUpdate SOS model:\n\n```javascript\nassignedBy:{\ntype:mongoose.Schema.Types.ObjectId,\nref:\"User\"\n}\n```\n\n---\n\nAdmin assigns:\n\n```javascript\n{\nvolunteer:\"volunteerId\",\nstatus:\"Accepted\"\n}\n```\n\n---\n\nController:\n\n```javascript\nexports.assignMission =\nasync(req,res)=>{\n\nconst sos =\nawait SOS.findByIdAndUpdate(\n\nreq.params.id,\n\n{\n\nvolunteer:req.body.volunteerId,\n\nstatus:\"Accepted\"\n\n},\n\n{\n\nnew:true\n\n}\n\n);\n\nres.json(sos);\n\n};\n```\n\n---\n\n# Step 11: Shelter Management UI\n\nAdmin can:\n\n```text\nAdd Shelter\nEdit Shelter\nDelete Shelter\n```\n\nAPI endpoints:\n\n```text\nPOST /api/shelters\n\nPUT /api/shelters/:id\n\nDELETE /api/shelters/:id\n```\n\n---\n\n# Step 12: Resource Allocation System\n\nWhen disaster occurs:\n\nAdmin allocates:\n\n```text\n100 Food Packets\n\n50 Water Bottles\n\n20 Blankets\n```\n\nStore:\n\n```javascript\n{\ndisasterId,\nresourceId,\nquantityAllocated\n}\n```\n\n---\n\n# Step 13: Inventory Tracking\n\nDashboard shows:\n\n```text\nFood = 1000\n\nAllocated = 300\n\nRemaining = 700\n```\n\nThis is a great feature for interviews because it demonstrates database relationships and business logic.\n\n---\n\n# Step 14: Real-Time Admin Alerts\n\nWhenever:\n\n- New disaster\n- New SOS\n- Volunteer accepted mission\n\nEmit:\n\n```javascript\nglobal.io.emit(\n\"admin-alert\",\ndata\n);\n```\n\nAdmin dashboard:\n\n```javascript\nsocket.on(\n\n\"admin-alert\",\n\n(data)=>{\n\nalert(\n\"New Emergency Event\"\n);\n\n}\n\n);\n```\n\n---\n\n# Phase 5 Complete\n\nYou now have:\n\n✅ Resource Inventory Management  \n✅ Shelter Management  \n✅ Volunteer Approval System  \n✅ Mission Assignment System  \n✅ Dashboard Analytics  \n✅ Resource Allocation  \n✅ Real-Time Admin Notifications  \n✅ Emergency Coordination Center\n\n---\n\n# Remaining Final Phase\n\n**Phase 6: AI + Production Features**\n\nThis is what will make the project stand out on a resume:\n\n### AI Features\n- Disaster image classification (Flood, Fire, Cyclone, Earthquake)\n- Severity prediction\n- Resource recommendation engine\n\n### Production Features\n- Email notifications\n- Weather alerts\n- Cloudinary image storage\n- Deployment\n- Security hardening\n- Role-based access control\n- Rate limiting\n- Audit logs\n\nAfter Phase 6, you'll have a project that's strong enough to discuss in software engineering, backend, and AI-focused interviews.",
+  {},
+  {
+    "_140": 381,
+    "_147": 401,
+    "_35": 402,
+    "_37": 403,
+    "_151": 404,
+    "_153": 154,
+    "_156": 157,
+    "_158": 405,
+    "_160": 161
+  },
+  "5eec7191-3ac0-4570-9bf7-6225c60d7f2c",
+  [
+    362
+  ],
+  {
+    "_358": 378,
+    "_158": 411
+  },
+  1780767823.197,
+  1780767852.465326,
+  {
+    "_353": 354,
+    "_355": 409
+  },
+  {
+    "_369": 406,
+    "_371": 407,
+    "_180": 393,
+    "_373": -5,
+    "_184": 394,
+    "_186": 394,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 408
+  },
+  [],
+  [
+    410
+  ],
+  "phase 5",
+  {},
+  {
+    "_140": 399,
+    "_147": 415,
+    "_35": 416,
+    "_37": 417,
+    "_151": 418,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 419,
+    "_160": 161,
+    "_162": 163
+  },
+  "4effdffe-df85-4701-a0d9-3ebb7e0bb3b7",
+  [
+    381
+  ],
+  {
+    "_358": 359,
+    "_158": 479
+  },
+  1780767785.835456,
+  1780902960.510114,
+  {
+    "_353": 354,
+    "_355": 477
+  },
+  {
+    "_164": 420,
+    "_166": 26,
+    "_167": 421,
+    "_169": 422,
+    "_171": 423,
+    "_173": 90,
+    "_174": 424,
+    "_176": 425,
+    "_178": 426,
+    "_180": 427,
+    "_182": 183,
+    "_184": 428,
+    "_186": 428,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 413,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 476
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 429,
+    "_194": 430,
+    "_196": 431,
+    "_198": 432,
+    "_200": 433,
+    "_202": 434,
+    "_204": 435,
+    "_206": 436,
+    "_208": 437,
+    "_210": 438,
+    "_212": 439,
+    "_214": 440,
+    "_216": 441,
+    "_218": 442,
+    "_220": 443,
+    "_222": 444,
+    "_224": 445,
+    "_226": 446,
+    "_228": 447,
+    "_230": 448,
+    "_232": 449,
+    "_234": 450,
+    "_236": 451
+  },
+  [],
+  [
+    191
+  ],
+  "a9caad43-1577-48b2-935a-59fb8e106dc4",
+  "8d6ae1fd-e507-43b9-8d2b-6e066b27a193",
+  {
+    "_140": 475,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 473,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 472,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 471,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 470,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 469,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 468,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 467,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 466,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 465,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 464,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 463,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 462,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 461,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 460,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 459,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 458,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 457,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 456,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 455,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 454,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 453,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 452,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "y7kd9c",
+  "g8eeqe",
+  "sxekat",
+  "w7a1we",
+  "uygjv0",
+  "472xxi",
+  "v0etlt",
+  "f52v9b",
+  "0vv1hu",
+  "f0th7w",
+  "srqeed",
+  "ibnua3",
+  "x19266",
+  "02rwyh",
+  "ytxova",
+  "dt8jj6",
+  "80cwob",
+  "3oxnzt",
+  "hwiqti",
+  "5ba72q",
+  "ijp7wo",
+  "7q9q7g",
+  "html",
+  "ox3ym7",
+  [
+    352
+  ],
+  [
+    478
+  ],
+  "Awesome. **Phase 4: Live Disaster Map** is the feature that will make judges immediately understand your project.\n\n---\n\n# What We'll Build\n\nThe map will display:\n\n📍 Disaster Reports  \n🚨 SOS Requests  \n🙋 Volunteers  \n🏠 Shelters  \n🏥 Hospitals (optional later)\n\nAll on a real interactive map.\n\n---\n\n# Step 1: Install Leaflet\n\nAdd this to `map.html`\n\n```html\n<link\nrel=\"stylesheet\"\nhref=\"https://unpkg.com/leaflet/dist/leaflet.css\"\n/>\n\n<script\nsrc=\"https://unpkg.com/leaflet/dist/leaflet.js\">\n</script>\n```\n\n---\n\n# Step 2: Create Map Page\n\n### `map.html`\n\n```html\n<!DOCTYPE html>\n<html>\n\n<head>\n\n<title>Live Disaster Map</title>\n\n<link\nrel=\"stylesheet\"\nhref=\"https://unpkg.com/leaflet/dist/leaflet.css\"\n/>\n\n<style>\n\nbody{\nmargin:0;\npadding:0;\n}\n\n#map{\n\nheight:100vh;\nwidth:100%;\n\n}\n\n</style>\n\n</head>\n\n<body>\n\n<div id=\"map\"></div>\n\n<script src=\"/socket.io/socket.io.js\"></script>\n<script src=\"js/map.js\"></script>\n\n</body>\n\n</html>\n```\n\n---\n\n# Step 3: Initialize Map\n\n### `frontend/js/map.js`\n\n```javascript\nconst map = L.map(\"map\").setView(\n[22.5726,88.3639],\n12\n);\n\nL.tileLayer(\n\"https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png\",\n{\nattribution:\"OpenStreetMap\"\n}\n).addTo(map);\n```\n\nInitially centered on Kolkata.\n\n---\n\n# Step 4: Show User's Current Location\n\nAdd:\n\n```javascript\nnavigator.geolocation.getCurrentPosition(\n\n(position)=>{\n\nconst lat =\nposition.coords.latitude;\n\nconst lng =\nposition.coords.longitude;\n\nmap.setView([lat,lng],13);\n\nL.marker([lat,lng])\n\n.addTo(map)\n\n.bindPopup(\n\"You are here\"\n);\n\n}\n\n);\n```\n\n---\n\n# Step 5: Display Disaster Reports\n\nCreate function:\n\n```javascript\nasync function loadDisasters(){\n\nconst res =\nawait fetch(\n\"http://localhost:5000/api/disasters\"\n);\n\nconst disasters =\nawait res.json();\n\ndisasters.forEach(disaster=>{\n\nL.marker([\n\ndisaster.latitude,\n\ndisaster.longitude\n\n])\n\n.addTo(map)\n\n.bindPopup(`\n\n<h3>${disaster.title}</h3>\n\n<p>${disaster.type}</p>\n\n<p>${disaster.status}</p>\n\n`);\n\n});\n\n}\n```\n\nRun:\n\n```javascript\nloadDisasters();\n```\n\n---\n\n# Step 6: Different Icons\n\nCreate custom icons.\n\n```javascript\nconst floodIcon =\nL.icon({\n\niconUrl:\n\"images/flood.png\",\n\niconSize:[40,40]\n\n});\n```\n\nLikewise:\n\n```text\nfire.png\nearthquake.png\ncyclone.png\nsos.png\nvolunteer.png\nshelter.png\n```\n\n---\n\nUse:\n\n```javascript\nL.marker(\n[lat,lng],\n{\nicon:floodIcon\n}\n)\n```\n\n---\n\n# Step 7: Show SOS Locations\n\nCreate:\n\n```javascript\nasync function loadSOS(){\n\nconst token =\nlocalStorage.getItem(\n\"token\"\n);\n\nconst res =\nawait fetch(\n\n\"http://localhost:5000/api/sos\",\n\n{\n\nheaders:{\nAuthorization:\n`Bearer ${token}`\n}\n\n}\n\n);\n\nconst sosData =\nawait res.json();\n\nsosData.forEach(sos=>{\n\nL.marker(\n\n[\nsos.latitude,\nsos.longitude\n],\n\n{\nicon:sosIcon\n}\n\n)\n\n.addTo(map)\n\n.bindPopup(\n\n`SOS : ${sos.status}`\n\n);\n\n});\n\n}\n```\n\nRun:\n\n```javascript\nloadSOS();\n```\n\n---\n\n# Step 8: Shelter Model\n\n### `models/Shelter.js`\n\n```javascript\nconst mongoose =\nrequire(\"mongoose\");\n\nconst shelterSchema =\nnew mongoose.Schema({\n\nname:String,\n\ncapacity:Number,\n\navailableBeds:Number,\n\nlatitude:Number,\n\nlongitude:Number,\n\ncontact:String\n\n});\n\nmodule.exports =\nmongoose.model(\n\"Shelter\",\nshelterSchema\n);\n```\n\n---\n\n# Step 9: Shelter Controller\n\n```javascript\nconst Shelter =\nrequire(\"../models/Shelter\");\n\nexports.getShelters =\nasync(req,res)=>{\n\nconst shelters =\nawait Shelter.find();\n\nres.json(shelters);\n\n};\n```\n\n---\n\n# Step 10: Shelter Routes\n\n```javascript\nrouter.get(\n\"/\",\ngetShelters\n);\n```\n\nMount:\n\n```javascript\napp.use(\n\"/api/shelters\",\nshelterRoutes\n);\n```\n\n---\n\n# Step 11: Display Shelters\n\n```javascript\nasync function loadShelters(){\n\nconst res =\nawait fetch(\n\"http://localhost:5000/api/shelters\"\n);\n\nconst shelters =\nawait res.json();\n\nshelters.forEach(shelter=>{\n\nL.marker(\n\n[\nshelter.latitude,\nshelter.longitude\n],\n\n{\nicon:shelterIcon\n}\n\n)\n\n.addTo(map)\n\n.bindPopup(`\n\n<h3>${shelter.name}</h3>\n\n<p>\nBeds:\n${shelter.availableBeds}\n</p>\n\n`);\n\n});\n\n}\n```\n\nRun:\n\n```javascript\nloadShelters();\n```\n\n---\n\n# Step 12: Volunteer Live Tracking\n\n## New Collection\n\n### VolunteerLocation\n\n```javascript\n{\nvolunteerId,\nlatitude,\nlongitude,\nupdatedAt\n}\n```\n\n---\n\nVolunteers send location every 10 seconds.\n\n```javascript\nnavigator.geolocation\n.getCurrentPosition(\n(position)=>{\n\nsocket.emit(\n\n\"volunteer-location\",\n\n{\n\nlatitude:\nposition.coords.latitude,\n\nlongitude:\nposition.coords.longitude\n\n}\n\n);\n\n}\n);\n```\n\n---\n\n# Step 13: Socket.io Live Marker Updates\n\nBackend:\n\n```javascript\nsocket.on(\n\n\"volunteer-location\",\n\n(data)=>{\n\nio.emit(\n\n\"update-volunteer\",\n\ndata\n\n);\n\n}\n\n);\n```\n\nFrontend:\n\n```javascript\nsocket.on(\n\n\"update-volunteer\",\n\n(data)=>{\n\nL.marker(\n[\ndata.latitude,\ndata.longitude\n]\n)\n\n.addTo(map);\n\n}\n\n);\n```\n\n---\n\n# Step 14: Real-Time Disaster Updates\n\nWhen a disaster is reported:\n\n```javascript\nglobal.io.emit(\n\"new-disaster\",\ndisaster\n);\n```\n\nMap page:\n\n```javascript\nsocket.on(\n\n\"new-disaster\",\n\n(data)=>{\n\nL.marker(\n\n[\ndata.latitude,\ndata.longitude\n]\n\n)\n\n.addTo(map);\n\n}\n\n);\n```\n\n---\n\n# Phase 4 Complete\n\nYou now have:\n\n✅ Interactive Leaflet Map  \n✅ Disaster Markers  \n✅ SOS Markers  \n✅ Shelter Markers  \n✅ User Location Tracking  \n✅ Volunteer Tracking  \n✅ Real-Time Map Updates  \n✅ Socket.io Integration\n\n---\n\n# Phase 5 (Resource & Shelter Management)\n\nNext we'll build:\n\n### Admin Control Center\n\nFeatures:\n\n- Resource inventory\n- Shelter management\n- Volunteer management\n- Rescue mission assignment\n- Dashboard analytics\n- Emergency response coordination\n\nThis phase will turn DisasterConnect into a complete disaster-response platform rather than just a reporting app.",
+  {},
+  {
+    "_140": 413,
+    "_147": 483,
+    "_35": 484,
+    "_37": 485,
+    "_151": 486,
+    "_153": 154,
+    "_156": 157,
+    "_158": 487,
+    "_160": 161
+  },
+  "bbf035c2-39c5-455a-82b0-418f57f18480",
+  [
+    399
+  ],
+  {
+    "_358": 378,
+    "_158": 493
+  },
+  1780767784.257,
+  1780767812.4599,
+  {
+    "_353": 354,
+    "_355": 491
+  },
+  {
+    "_369": 488,
+    "_371": 489,
+    "_180": 427,
+    "_373": -5,
+    "_184": 428,
+    "_186": 428,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 490
+  },
+  [],
+  [
+    492
+  ],
+  "phase 4",
+  {},
+  {
+    "_140": 481,
+    "_147": 497,
+    "_35": 498,
+    "_37": 499,
+    "_151": 500,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 501,
+    "_160": 161,
+    "_162": 163
+  },
+  "f4e605a8-97cc-43cf-8b9e-5510b7cd5927",
+  [
+    413
+  ],
+  {
+    "_358": 359,
+    "_158": 542
+  },
+  1780767739.57133,
+  1780844511.844917,
+  {
+    "_353": 354,
+    "_355": 540
+  },
+  {
+    "_164": 502,
+    "_166": 26,
+    "_167": 503,
+    "_169": 504,
+    "_171": 505,
+    "_173": 90,
+    "_174": 506,
+    "_176": 507,
+    "_178": 508,
+    "_180": 509,
+    "_182": 183,
+    "_184": 510,
+    "_186": 510,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 495,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 539
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 511,
+    "_194": 512,
+    "_196": 513,
+    "_198": 514,
+    "_200": 515,
+    "_202": 516,
+    "_204": 517,
+    "_206": 518,
+    "_208": 519,
+    "_210": 520,
+    "_212": 521,
+    "_214": 522,
+    "_216": 523,
+    "_218": 524
+  },
+  [],
+  [
+    191
+  ],
+  "2f1c2562-8ae4-4e66-97ee-f187b5efdee3",
+  "fe060899-7c55-46d4-9ac7-c7da575f7a0d",
+  {
+    "_140": 538,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 537,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 536,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 535,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 534,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 533,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 532,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 531,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 530,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 529,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 528,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 527,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 526,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 525,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "ofetws",
+  "4z404s",
+  "neudof",
+  "gmgeu8",
+  "hbvodd",
+  "833hgd",
+  "3qpv41",
+  "nrdarc",
+  "861vx7",
+  "x3fxr5",
+  "3xk18l",
+  "640fgb",
+  "3oo3o0",
+  "7tqy1a",
+  [
+    352
+  ],
+  [
+    541
+  ],
+  "Excellent. Phase 3 is where your project starts feeling like a real emergency response system.\n\n# Phase 3: Real-Time SOS System (Socket.io)\n\n## Goal\n\nWhen a citizen clicks **SOS**:\n\n1. Location is captured.\n2. SOS request is stored in MongoDB.\n3. All online volunteers instantly receive the alert.\n4. A volunteer can accept the SOS.\n5. Citizen sees rescue status updates in real time.\n\n---\n\n# Step 1: Create SOS Model\n\n### `models/SOS.js`\n\n```javascript\nconst mongoose = require(\"mongoose\");\n\nconst sosSchema = new mongoose.Schema(\n{\n    citizen:{\n        type:mongoose.Schema.Types.ObjectId,\n        ref:\"User\",\n        required:true\n    },\n\n    volunteer:{\n        type:mongoose.Schema.Types.ObjectId,\n        ref:\"User\"\n    },\n\n    latitude:{\n        type:Number,\n        required:true\n    },\n\n    longitude:{\n        type:Number,\n        required:true\n    },\n\n    status:{\n        type:String,\n        enum:[\n            \"Pending\",\n            \"Accepted\",\n            \"In Progress\",\n            \"Completed\"\n        ],\n        default:\"Pending\"\n    }\n},\n{\n    timestamps:true\n}\n);\n\nmodule.exports = mongoose.model(\"SOS\",sosSchema);\n```\n\n---\n\n# Step 2: Setup Socket.io Server\n\nInstall if not already installed:\n\n```bash\nnpm install socket.io\n```\n\n---\n\n## Update server.js\n\nReplace app.listen with:\n\n```javascript\nconst http = require(\"http\");\nconst { Server } = require(\"socket.io\");\n\nconst server = http.createServer(app);\n\nconst io = new Server(server,{\n    cors:{\n        origin:\"*\"\n    }\n});\n\nglobal.io = io;\n\nio.on(\"connection\",(socket)=>{\n\n    console.log(\"User Connected\");\n\n    socket.on(\"disconnect\",()=>{\n\n        console.log(\"User Disconnected\");\n\n    });\n\n});\n\nserver.listen(PORT,()=>{\n\n    console.log(`Server running on ${PORT}`);\n\n});\n```\n\n---\n\n# Step 3: Create SOS Controller\n\n### `controllers/sosController.js`\n\n```javascript\nconst SOS = require(\"../models/SOS\");\n\nexports.createSOS = async(req,res)=>{\n\n    try{\n\n        const sos = await SOS.create({\n\n            citizen:req.user.id,\n\n            latitude:req.body.latitude,\n\n            longitude:req.body.longitude\n\n        });\n\n        global.io.emit(\n            \"new-sos\",\n            sos\n        );\n\n        res.status(201).json(sos);\n\n    }\n    catch(error){\n\n        res.status(500).json({\n            message:error.message\n        });\n\n    }\n\n};\n```\n\n---\n\n# Step 4: Get SOS Requests\n\nAdd:\n\n```javascript\nexports.getAllSOS = async(req,res)=>{\n\n    try{\n\n        const sosRequests =\n        await SOS.find()\n        .populate(\"citizen\",\"name email\")\n        .populate(\"volunteer\",\"name\");\n\n        res.json(sosRequests);\n\n    }\n    catch(error){\n\n        res.status(500).json({\n            message:error.message\n        });\n\n    }\n\n};\n```\n\n---\n\n# Step 5: Volunteer Accept SOS\n\nAdd:\n\n```javascript\nexports.acceptSOS = async(req,res)=>{\n\n    try{\n\n        const sos =\n        await SOS.findByIdAndUpdate(\n\n            req.params.id,\n\n            {\n                volunteer:req.user.id,\n                status:\"Accepted\"\n            },\n\n            {\n                new:true\n            }\n\n        );\n\n        global.io.emit(\n            \"sos-accepted\",\n            sos\n        );\n\n        res.json(sos);\n\n    }\n    catch(error){\n\n        res.status(500).json({\n            message:error.message\n        });\n\n    }\n\n};\n```\n\n---\n\n# Step 6: SOS Routes\n\n### `routes/sosRoutes.js`\n\n```javascript\nconst express = require(\"express\");\n\nconst router = express.Router();\n\nconst auth =\nrequire(\"../middleware/authMiddleware\");\n\nconst {\n\ncreateSOS,\ngetAllSOS,\nacceptSOS\n\n}\n=\nrequire(\"../controllers/sosController\");\n\nrouter.post(\n\"/\",\nauth,\ncreateSOS\n);\n\nrouter.get(\n\"/\",\nauth,\ngetAllSOS\n);\n\nrouter.put(\n\"/accept/:id\",\nauth,\nacceptSOS\n);\n\nmodule.exports = router;\n```\n\n---\n\n# Step 7: Connect Routes\n\n### server.js\n\n```javascript\nconst sosRoutes =\nrequire(\"./routes/sosRoutes\");\n\napp.use(\n\"/api/sos\",\nsosRoutes\n);\n```\n\n---\n\n# Step 8: Citizen SOS Page\n\n### `sos.html`\n\n```html\n<h1>Emergency SOS</h1>\n\n<button id=\"sosBtn\">\nSEND SOS\n</button>\n\n<script src=\"js/sos.js\"></script>\n```\n\n---\n\n# Step 9: Citizen SOS JS\n\n### `js/sos.js`\n\n```javascript\ndocument\n.getElementById(\"sosBtn\")\n\n.addEventListener(\n\n\"click\",\n\n()=>{\n\nnavigator.geolocation\n.getCurrentPosition(\n\nasync(position)=>{\n\nconst token =\nlocalStorage.getItem(\n\"token\"\n);\n\nawait fetch(\n\n\"http://localhost:5000/api/sos\",\n\n{\n\nmethod:\"POST\",\n\nheaders:{\n\n\"Content-Type\":\n\"application/json\",\n\nAuthorization:\n`Bearer ${token}`\n\n},\n\nbody:JSON.stringify({\n\nlatitude:\nposition.coords.latitude,\n\nlongitude:\nposition.coords.longitude\n\n})\n\n}\n\n);\n\nalert(\n\"SOS Sent Successfully\"\n);\n\n}\n\n);\n\n}\n\n);\n```\n\n---\n\n# Step 10: Volunteer Dashboard\n\n### `volunteer.html`\n\n```html\n<h1>Volunteer Dashboard</h1>\n\n<div id=\"sosContainer\"></div>\n\n<script src=\"/socket.io/socket.io.js\"></script>\n\n<script src=\"js/volunteer.js\"></script>\n```\n\n---\n\n# Step 11: Volunteer Real-Time Listener\n\n### `js/volunteer.js`\n\n```javascript\nconst socket = io(\n\"http://localhost:5000\"\n);\n\nsocket.on(\n\n\"new-sos\",\n\n(data)=>{\n\nalert(\n\"Emergency SOS Received\"\n);\n\nloadSOS();\n\n}\n\n);\n\nasync function loadSOS(){\n\nconst token =\nlocalStorage.getItem(\n\"token\"\n);\n\nconst res =\nawait fetch(\n\n\"http://localhost:5000/api/sos\",\n\n{\n\nheaders:{\nAuthorization:\n`Bearer ${token}`\n}\n\n}\n\n);\n\nconst sosData =\nawait res.json();\n\nconst container =\ndocument.getElementById(\n\"sosContainer\"\n);\n\ncontainer.innerHTML = \"\";\n\nsosData.forEach(sos=>{\n\ncontainer.innerHTML += `\n\n<div>\n\n<h3>\nSOS Request\n</h3>\n\n<p>\nStatus:\n${sos.status}\n</p>\n\n<button\nonclick=\"acceptSOS('${sos._id}')\">\n\nAccept\n\n</button>\n\n</div>\n\n`;\n\n});\n\n}\n\nloadSOS();\n```\n\n---\n\n# Step 12: Accept SOS Function\n\nAdd inside volunteer.js\n\n```javascript\nasync function acceptSOS(id){\n\nconst token =\nlocalStorage.getItem(\n\"token\"\n);\n\nawait fetch(\n\n`http://localhost:5000/api/sos/accept/${id}`,\n\n{\n\nmethod:\"PUT\",\n\nheaders:{\nAuthorization:\n`Bearer ${token}`\n}\n\n}\n\n);\n\nloadSOS();\n\n}\n```\n\n---\n\n# Step 13: Real-Time Status Updates\n\nAdd:\n\n```javascript\nsocket.on(\n\n\"sos-accepted\",\n\n(data)=>{\n\nalert(\n\"SOS Accepted By Volunteer\"\n);\n\nloadSOS();\n\n}\n\n);\n```\n\n---\n\n# Current Capabilities\n\n### Citizen\n\n✅ Login\n\n✅ Report Disaster\n\n✅ Upload Images\n\n✅ Send SOS\n\n---\n\n### Volunteer\n\n✅ Receive SOS Instantly\n\n✅ View Requests\n\n✅ Accept Requests\n\n---\n\n### System\n\n✅ MongoDB Storage\n\n✅ JWT Authentication\n\n✅ Socket.io Real-Time Communication\n\n---\n\n# Phase 4 (Major Feature)\n\nNext we'll build:\n\n### Live Disaster Map\n\nUsing:\n\n- Leaflet.js\n- OpenStreetMap\n- Geolocation API\n\nFeatures:\n\n✅ Live Disaster Markers  \n✅ Live SOS Markers  \n✅ Volunteer Tracking  \n✅ Shelter Locations  \n✅ Real-Time Marker Updates via Socket.io\n\nThis map will become the centerpiece of your project demo and dashboard.",
+  {},
+  {
+    "_140": 495,
+    "_147": 546,
+    "_35": 547,
+    "_151": 548,
+    "_153": 154,
+    "_156": 157,
+    "_158": 549,
+    "_160": 161
+  },
+  "f7e8eb0e-3788-4f7d-b06f-ffb3ab04f5c4",
+  [
+    481
+  ],
+  {
+    "_358": 359,
+    "_158": 554
+  },
+  1780767739.554835,
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  "is_redacted",
+  "model_editable_context",
+  "model_set_context",
+  "",
+  {},
+  {
+    "_140": 544,
+    "_147": 558,
+    "_35": 559,
+    "_151": 560,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 562,
+    "_160": 161
+  },
+  "14c88fad-e084-4c26-b1af-55562047f96f",
+  [
+    495
+  ],
+  {
+    "_358": 567,
+    "_158": 568
+  },
+  1780767739.5278795,
+  {
+    "_353": 354,
+    "_355": 566
+  },
+  0,
+  {
+    "_563": 26,
+    "_178": 564,
+    "_180": 509,
+    "_182": 183,
+    "_184": 510,
+    "_186": 510,
+    "_187": 90,
+    "_47": 48,
+    "_189": 556,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  "rebase_developer_message",
+  [
+    191
+  ],
+  "is_visually_hidden_from_conversation",
+  [
+    553
+  ],
+  "system",
+  {},
+  {
+    "_140": 556,
+    "_147": 572,
+    "_35": 573,
+    "_37": 574,
+    "_151": 575,
+    "_153": 154,
+    "_156": 157,
+    "_158": 576,
+    "_160": 161
+  },
+  "bf92206e-d595-445a-8b48-9716a1e2cf18",
+  [
+    544
+  ],
+  {
+    "_358": 378,
+    "_158": 582
+  },
+  1780767737.911,
+  1780767767.734703,
+  {
+    "_353": 354,
+    "_355": 580
+  },
+  {
+    "_369": 577,
+    "_371": 578,
+    "_180": 509,
+    "_373": -5,
+    "_184": 510,
+    "_186": 510,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 579
+  },
+  [],
+  [
+    581
+  ],
+  "phase 3 ",
+  {},
+  {
+    "_140": 570,
+    "_147": 586,
+    "_35": 587,
+    "_37": 588,
+    "_151": 589,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 590,
+    "_160": 161,
+    "_162": 163
+  },
+  "a2822d9b-db9e-490a-9145-da90a969b355",
+  [
+    556
+  ],
+  {
+    "_358": 359,
+    "_158": 632
+  },
+  1780337270.316235,
+  1780768266.35423,
+  {
+    "_353": 354,
+    "_355": 630
+  },
+  {
+    "_164": 591,
+    "_166": 26,
+    "_167": 592,
+    "_169": 593,
+    "_171": 594,
+    "_173": 90,
+    "_174": 595,
+    "_176": 596,
+    "_180": 597,
+    "_182": 183,
+    "_184": 598,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 584,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 629
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 599,
+    "_194": 600,
+    "_196": 601,
+    "_198": 602,
+    "_200": 603,
+    "_202": 604,
+    "_204": 605,
+    "_206": 606,
+    "_208": 607,
+    "_210": 608,
+    "_212": 609,
+    "_214": 610,
+    "_216": 611,
+    "_218": 612,
+    "_220": 613
+  },
+  [],
+  "143d5bcf-f423-408e-b15a-0f521799a965",
+  "c63c745b-b33a-4e12-ba51-0239920d2669",
+  {
+    "_140": 628,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 627,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 626,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 625,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 624,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 623,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 622,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 621,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 620,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 619,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 618,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 617,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 616,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 615,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 614,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "vb99dn",
+  "t2m009",
+  "0ty2ie",
+  "uc8cc1",
+  "vdp38u",
+  "zu8kvj",
+  "1n4a21",
+  "6t35fa",
+  "ybdu95",
+  "kpz2go",
+  "z1agk3",
+  "6os9u7",
+  "6e8ez9",
+  "4diocx",
+  "p9yv52",
+  [
+    352
+  ],
+  [
+    631
+  ],
+  "Excellent. Now we'll build **Phase 2: Disaster Reporting System**.\n\nBy the end of this phase, users can:\n\n✅ Report disasters  \n✅ Upload images  \n✅ Store disaster reports in MongoDB  \n✅ View all reported disasters  \n✅ Track report status (Pending/Verified/Resolved)  \n✅ Admin can verify reports\n\n---\n\n# Phase 2 Folder Updates\n\n```text\nbackend/\n│\n├── models/\n│   ├── User.js\n│   └── Disaster.js\n│\n├── controllers/\n│   ├── authController.js\n│   └── disasterController.js\n│\n├── routes/\n│   ├── authRoutes.js\n│   └── disasterRoutes.js\n│\n├── middleware/\n│   ├── authMiddleware.js\n│\n├── uploads/\n```\n\n---\n\n# Step 1: Create Disaster Model\n\n### `models/Disaster.js`\n\n```javascript\nconst mongoose = require(\"mongoose\");\n\nconst disasterSchema = new mongoose.Schema(\n{\n    title:{\n        type:String,\n        required:true\n    },\n\n    description:{\n        type:String,\n        required:true\n    },\n\n    type:{\n        type:String,\n        required:true\n    },\n\n    image:{\n        type:String\n    },\n\n    latitude:{\n        type:Number,\n        required:true\n    },\n\n    longitude:{\n        type:Number,\n        required:true\n    },\n\n    severity:{\n        type:String,\n        enum:[\"Low\",\"Medium\",\"High\"],\n        default:\"Low\"\n    },\n\n    status:{\n        type:String,\n        enum:[\n            \"Pending\",\n            \"Verified\",\n            \"Resolved\"\n        ],\n        default:\"Pending\"\n    },\n\n    reportedBy:{\n        type:mongoose.Schema.Types.ObjectId,\n        ref:\"User\"\n    }\n},\n{\n    timestamps:true\n}\n);\n\nmodule.exports =\nmongoose.model(\n    \"Disaster\",\n    disasterSchema\n);\n```\n\n---\n\n# Step 2: Install Multer\n\n```bash\nnpm install multer\n```\n\n---\n\n# Step 3: Multer Configuration\n\nCreate:\n\n### `middleware/uploadMiddleware.js`\n\n```javascript\nconst multer = require(\"multer\");\n\nconst storage =\nmulter.diskStorage({\n\ndestination:function(req,file,cb){\n\ncb(null,\"uploads/\");\n\n},\n\nfilename:function(req,file,cb){\n\ncb(\nnull,\nDate.now() + \"-\" + file.originalname\n);\n\n}\n\n});\n\nmodule.exports =\nmulter({storage});\n```\n\n---\n\n# Step 4: Disaster Controller\n\n### `controllers/disasterController.js`\n\n```javascript\nconst Disaster =\nrequire(\"../models/Disaster\");\n\n\n// CREATE REPORT\n\nexports.createDisaster =\nasync(req,res)=>{\n\ntry{\n\nconst disaster =\nawait Disaster.create({\n\ntitle:req.body.title,\n\ndescription:req.body.description,\n\ntype:req.body.type,\n\nseverity:req.body.severity,\n\nlatitude:req.body.latitude,\n\nlongitude:req.body.longitude,\n\nimage:req.file\n? req.file.filename\n: \"\",\n\nreportedBy:req.user.id\n\n});\n\nres.status(201).json(disaster);\n\n}\ncatch(error){\n\nres.status(500).json({\nmessage:error.message\n});\n\n}\n\n};\n\n\n// GET ALL REPORTS\n\nexports.getDisasters =\nasync(req,res)=>{\n\ntry{\n\nconst disasters =\nawait Disaster.find()\n.populate(\n\"reportedBy\",\n\"name email\"\n);\n\nres.json(disasters);\n\n}\ncatch(error){\n\nres.status(500).json({\nmessage:error.message\n});\n\n}\n\n};\n\n\n// VERIFY REPORT\n\nexports.verifyDisaster =\nasync(req,res)=>{\n\ntry{\n\nconst disaster =\nawait Disaster.findByIdAndUpdate(\n\nreq.params.id,\n\n{\nstatus:\"Verified\"\n},\n\n{\nnew:true\n}\n\n);\n\nres.json(disaster);\n\n}\ncatch(error){\n\nres.status(500).json({\nmessage:error.message\n});\n\n}\n\n};\n```\n\n---\n\n# Step 5: Disaster Routes\n\n### `routes/disasterRoutes.js`\n\n```javascript\nconst express =\nrequire(\"express\");\n\nconst router =\nexpress.Router();\n\nconst auth =\nrequire(\"../middleware/authMiddleware\");\n\nconst upload =\nrequire(\"../middleware/uploadMiddleware\");\n\nconst {\n\ncreateDisaster,\ngetDisasters,\nverifyDisaster\n\n}\n=\nrequire(\"../controllers/disasterController\");\n\nrouter.post(\n\"/\",\nauth,\nupload.single(\"image\"),\ncreateDisaster\n);\n\nrouter.get(\n\"/\",\ngetDisasters\n);\n\nrouter.put(\n\"/verify/:id\",\nauth,\nverifyDisaster\n);\n\nmodule.exports = router;\n```\n\n---\n\n# Step 6: Connect Routes\n\n### `server.js`\n\n```javascript\nconst disasterRoutes =\nrequire(\"./routes/disasterRoutes\");\n```\n\nAdd:\n\n```javascript\napp.use(\n\"/api/disasters\",\ndisasterRoutes\n);\n```\n\n---\n\n# Step 7: Serve Uploaded Images\n\nIn `server.js`\n\n```javascript\napp.use(\n\"/uploads\",\nexpress.static(\"uploads\")\n);\n```\n\n---\n\n# Step 8: Create Disaster Report Page\n\n### `report.html`\n\n```html\n<h2>Report Disaster</h2>\n\n<form id=\"reportForm\">\n\n<input\ntype=\"text\"\nid=\"title\"\nplaceholder=\"Title\">\n\n<br><br>\n\n<textarea\nid=\"description\"\nplaceholder=\"Description\">\n</textarea>\n\n<br><br>\n\n<select id=\"type\">\n\n<option>Flood</option>\n<option>Fire</option>\n<option>Earthquake</option>\n<option>Cyclone</option>\n\n</select>\n\n<br><br>\n\n<select id=\"severity\">\n\n<option>Low</option>\n<option>Medium</option>\n<option>High</option>\n\n</select>\n\n<br><br>\n\n<input\ntype=\"file\"\nid=\"image\">\n\n<br><br>\n\n<button>\nSubmit\n</button>\n\n</form>\n\n<script src=\"js/report.js\"></script>\n```\n\n---\n\n# Step 9: Report JS\n\n### `report.js`\n\n```javascript\nconst form =\ndocument.getElementById(\n\"reportForm\"\n);\n\nnavigator.geolocation\n.getCurrentPosition(\n\n(position)=>{\n\nwindow.latitude =\nposition.coords.latitude;\n\nwindow.longitude =\nposition.coords.longitude;\n\n}\n\n);\n\nform.addEventListener(\n\"submit\",\nasync(e)=>{\n\ne.preventDefault();\n\nconst token =\nlocalStorage.getItem(\n\"token\"\n);\n\nconst formData =\nnew FormData();\n\nformData.append(\n\"title\",\ndocument.getElementById(\n\"title\"\n).value\n);\n\nformData.append(\n\"description\",\ndocument.getElementById(\n\"description\"\n).value\n);\n\nformData.append(\n\"type\",\ndocument.getElementById(\n\"type\"\n).value\n);\n\nformData.append(\n\"severity\",\ndocument.getElementById(\n\"severity\"\n).value\n);\n\nformData.append(\n\"latitude\",\nlatitude\n);\n\nformData.append(\n\"longitude\",\nlongitude\n);\n\nformData.append(\n\"image\",\ndocument.getElementById(\n\"image\"\n).files[0]\n);\n\nconst res =\nawait fetch(\n\"http://localhost:5000/api/disasters\",\n{\n\nmethod:\"POST\",\n\nheaders:{\nAuthorization:\n`Bearer ${token}`\n},\n\nbody:formData\n\n}\n\n);\n\nconst data =\nawait res.json();\n\nalert(\n\"Disaster Report Submitted\"\n);\n\n});\n```\n\n---\n\n# Step 10: View Reports Page\n\n### `disasters.html`\n\n```html\n<h2>\nAll Disaster Reports\n</h2>\n\n<div id=\"reports\"></div>\n\n<script src=\"js/disasters.js\"></script>\n```\n\n---\n\n# Step 11: Fetch Reports\n\n### `disasters.js`\n\n```javascript\nasync function loadReports(){\n\nconst res =\nawait fetch(\n\"http://localhost:5000/api/disasters\"\n);\n\nconst data =\nawait res.json();\n\nconst reports =\ndocument.getElementById(\n\"reports\"\n);\n\ndata.forEach(disaster=>{\n\nreports.innerHTML += `\n\n<div>\n\n<h3>\n${disaster.title}\n</h3>\n\n<p>\n${disaster.description}\n</p>\n\n<p>\n${disaster.type}\n</p>\n\n<p>\n${disaster.status}\n</p>\n\n<img\nsrc=\"http://localhost:5000/uploads/${disaster.image}\"\nwidth=\"250\">\n\n</div>\n\n<hr>\n\n`;\n\n});\n\n}\n\nloadReports();\n```\n\n---\n\n# Step 12: Admin Verification\n\nAdmin clicks:\n\n```html\n<button onclick=\"verifyReport(id)\">\nVerify\n</button>\n```\n\nJavaScript:\n\n```javascript\nasync function verifyReport(id){\n\nconst token =\nlocalStorage.getItem(\n\"token\"\n);\n\nawait fetch(\n\n`http://localhost:5000/api/disasters/verify/${id}`,\n\n{\nmethod:\"PUT\",\n\nheaders:{\nAuthorization:\n`Bearer ${token}`\n}\n}\n\n);\n\nlocation.reload();\n\n}\n```\n\n---\n\n# Phase 2 Complete\n\nYou now have:\n\n✅ Disaster Report Model  \n✅ Image Uploads (Multer)  \n✅ Geolocation Capture  \n✅ Disaster Reporting API  \n✅ Disaster Listing API  \n✅ Uploaded Image Display  \n✅ Status Tracking  \n✅ Admin Verification\n\n# Phase 3 (Next)\n\nThis is where the project becomes impressive:\n\n### Real-Time SOS System\n\n- Emergency SOS button\n- Socket.io integration\n- Live volunteer alerts\n- Volunteer assignment\n- Rescue status updates\n- Real-time notifications without page refresh\n\nThis is usually the feature that stands out most in hackathon demos.",
+  {},
+  {
+    "_140": 584,
+    "_147": 636,
+    "_35": 637,
+    "_37": 638,
+    "_151": 639,
+    "_153": 154,
+    "_156": 157,
+    "_158": 640,
+    "_160": 161
+  },
+  "ec467b4a-d62c-46e0-9c7d-37b572ac8df3",
+  [
+    570
+  ],
+  {
+    "_358": 378,
+    "_158": 646
+  },
+  1780337269.379,
+  1780337300.97185,
+  {
+    "_353": 354,
+    "_355": 644
+  },
+  {
+    "_369": 641,
+    "_371": 642,
+    "_180": 597,
+    "_373": -5,
+    "_184": 598,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 643
+  },
+  [],
+  [
+    645
+  ],
+  "phase 2",
+  {},
+  {
+    "_140": 634,
+    "_147": 650,
+    "_35": 651,
+    "_37": 652,
+    "_151": 653,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 654,
+    "_160": 161,
+    "_162": 163
+  },
+  "eb35febd-ef9f-4d58-86f4-660e466089b6",
+  [
+    584
+  ],
+  {
+    "_358": 359,
+    "_158": 702
+  },
+  1780335176.738867,
+  1780498343.212232,
+  {
+    "_353": 354,
+    "_355": 700
+  },
+  {
+    "_164": 655,
+    "_166": 26,
+    "_167": 656,
+    "_169": 657,
+    "_171": 658,
+    "_173": 90,
+    "_174": 659,
+    "_176": 660,
+    "_180": 661,
+    "_182": 183,
+    "_184": 662,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 648,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 699
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 663,
+    "_194": 664,
+    "_196": 665,
+    "_198": 666,
+    "_200": 667,
+    "_202": 668,
+    "_204": 669,
+    "_206": 670,
+    "_208": 671,
+    "_210": 672,
+    "_212": 673,
+    "_214": 674,
+    "_216": 675,
+    "_218": 676,
+    "_220": 677,
+    "_222": 678,
+    "_224": 679,
+    "_226": 680
+  },
+  [],
+  "822c8d45-a8de-4166-a94d-ad6e243f74ac",
+  "3c649630-b847-4d01-b6d5-c0ea88eb8625",
+  {
+    "_140": 698,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 697,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 696,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 695,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 694,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 693,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 692,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 691,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 690,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 689,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 688,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 687,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 686,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 685,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 684,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 683,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 682,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 681,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "qicp0r",
+  "jxxbpp",
+  "fzva2l",
+  "rg1pcu",
+  "7uqk88",
+  "ehbhst",
+  "db75aj",
+  "dpf30k",
+  "41tcr6",
+  "a5l8ci",
+  "wa81oy",
+  "cp93p6",
+  "pujl4b",
+  "6l5pub",
+  "0eyymw",
+  "4r5zak",
+  "0ut71c",
+  "mu8o7t",
+  [
+    352
+  ],
+  [
+    701
+  ],
+  "Great. **Phase 1 = Authentication System**.\n\nBy the end of this phase, users will be able to:\n\n✅ Register  \n✅ Login  \n✅ Passwords stored securely (hashed)  \n✅ JWT token generated  \n✅ Protected dashboard access  \n✅ Role selection (Citizen / Volunteer / Admin)\n\n---\n\n# Step 1: Create User Model\n\n### `backend/models/User.js`\n\n```javascript\nconst mongoose = require(\"mongoose\");\n\nconst userSchema = new mongoose.Schema(\n{\n    name:{\n        type:String,\n        required:true\n    },\n\n    email:{\n        type:String,\n        required:true,\n        unique:true\n    },\n\n    password:{\n        type:String,\n        required:true\n    },\n\n    role:{\n        type:String,\n        enum:[\"citizen\",\"volunteer\",\"admin\"],\n        default:\"citizen\"\n    }\n},\n{\n    timestamps:true\n}\n);\n\nmodule.exports = mongoose.model(\"User\", userSchema);\n```\n\n---\n\n# Step 2: Create Auth Controller\n\n### `backend/controllers/authController.js`\n\n```javascript\nconst User = require(\"../models/User\");\nconst bcrypt = require(\"bcryptjs\");\nconst jwt = require(\"jsonwebtoken\");\n\n\n// REGISTER\n\nexports.registerUser = async(req,res)=>{\n\n    try{\n\n        const {name,email,password,role} = req.body;\n\n        const existingUser = await User.findOne({email});\n\n        if(existingUser){\n            return res.status(400).json({\n                message:\"User already exists\"\n            });\n        }\n\n        const salt = await bcrypt.genSalt(10);\n\n        const hashedPassword = await bcrypt.hash(password,salt);\n\n        const user = await User.create({\n            name,\n            email,\n            password:hashedPassword,\n            role\n        });\n\n        res.status(201).json({\n            message:\"User Registered Successfully\"\n        });\n\n    }\n    catch(error){\n\n        res.status(500).json({\n            message:error.message\n        });\n\n    }\n};\n\n\n\n// LOGIN\n\nexports.loginUser = async(req,res)=>{\n\n    try{\n\n        const {email,password} = req.body;\n\n        const user = await User.findOne({email});\n\n        if(!user){\n\n            return res.status(400).json({\n                message:\"Invalid Credentials\"\n            });\n\n        }\n\n        const isMatch = await bcrypt.compare(\n            password,\n            user.password\n        );\n\n        if(!isMatch){\n\n            return res.status(400).json({\n                message:\"Invalid Credentials\"\n            });\n\n        }\n\n        const token = jwt.sign(\n            {\n                id:user._id,\n                role:user.role\n            },\n            process.env.JWT_SECRET,\n            {\n                expiresIn:\"7d\"\n            }\n        );\n\n        res.status(200).json({\n\n            token,\n\n            user:{\n                id:user._id,\n                name:user.name,\n                email:user.email,\n                role:user.role\n            }\n\n        });\n\n    }\n    catch(error){\n\n        res.status(500).json({\n            message:error.message\n        });\n\n    }\n\n};\n```\n\n---\n\n# Step 3: Create Auth Routes\n\n### `backend/routes/authRoutes.js`\n\n```javascript\nconst express = require(\"express\");\n\nconst router = express.Router();\n\nconst {\n    registerUser,\n    loginUser\n} = require(\"../controllers/authController\");\n\nrouter.post(\"/register\", registerUser);\n\nrouter.post(\"/login\", loginUser);\n\nmodule.exports = router;\n```\n\n---\n\n# Step 4: Connect Routes\n\nOpen `server.js`\n\nAdd:\n\n```javascript\nconst authRoutes = require(\"./routes/authRoutes\");\n```\n\nAnd below middleware:\n\n```javascript\napp.use(\"/api/auth\", authRoutes);\n```\n\n---\n\n# Step 5: Test Register API\n\n### POST\n\n```text\nhttp://localhost:5000/api/auth/register\n```\n\nBody:\n\n```json\n{\n  \"name\":\"Abhinav\",\n  \"email\":\"abhinav@gmail.com\",\n  \"password\":\"123456\",\n  \"role\":\"citizen\"\n}\n```\n\nResponse:\n\n```json\n{\n  \"message\":\"User Registered Successfully\"\n}\n```\n\n---\n\n# Step 6: Test Login API\n\n### POST\n\n```text\nhttp://localhost:5000/api/auth/login\n```\n\nBody:\n\n```json\n{\n  \"email\":\"abhinav@gmail.com\",\n  \"password\":\"123456\"\n}\n```\n\nResponse:\n\n```json\n{\n  \"token\":\"eyJhb...\",\n  \"user\":{\n      \"id\":\"...\",\n      \"name\":\"Abhinav\",\n      \"email\":\"abhinav@gmail.com\",\n      \"role\":\"citizen\"\n  }\n}\n```\n\n---\n\n# Step 7: JWT Middleware\n\n### `backend/middleware/authMiddleware.js`\n\n```javascript\nconst jwt = require(\"jsonwebtoken\");\n\nmodule.exports = (req,res,next)=>{\n\n    const authHeader =\n        req.headers.authorization;\n\n    if(!authHeader){\n\n        return res.status(401).json({\n            message:\"No Token\"\n        });\n\n    }\n\n    const token =\n        authHeader.split(\" \")[1];\n\n    try{\n\n        const decoded =\n            jwt.verify(\n                token,\n                process.env.JWT_SECRET\n            );\n\n        req.user = decoded;\n\n        next();\n\n    }\n    catch(error){\n\n        return res.status(401).json({\n            message:\"Invalid Token\"\n        });\n\n    }\n\n};\n```\n\n---\n\n# Step 8: Protected Route\n\n### Create\n\n`routes/userRoutes.js`\n\n```javascript\nconst express = require(\"express\");\n\nconst router = express.Router();\n\nconst authMiddleware =\nrequire(\"../middleware/authMiddleware\");\n\nrouter.get(\n\"/profile\",\nauthMiddleware,\n(req,res)=>{\n\n    res.json({\n        message:\"Protected Route Accessed\",\n        user:req.user\n    });\n\n});\n\nmodule.exports = router;\n```\n\n---\n\n### Add to Server\n\n```javascript\nconst userRoutes =\nrequire(\"./routes/userRoutes\");\n\napp.use(\"/api/user\", userRoutes);\n```\n\n---\n\n# Step 9: Frontend Register Page\n\n### `register.html`\n\n```html\n<form id=\"registerForm\">\n\n<input\ntype=\"text\"\nid=\"name\"\nplaceholder=\"Name\">\n\n<input\ntype=\"email\"\nid=\"email\"\nplaceholder=\"Email\">\n\n<input\ntype=\"password\"\nid=\"password\"\nplaceholder=\"Password\">\n\n<select id=\"role\">\n\n<option value=\"citizen\">\nCitizen\n</option>\n\n<option value=\"volunteer\">\nVolunteer\n</option>\n\n</select>\n\n<button>\nRegister\n</button>\n\n</form>\n\n<script src=\"js/register.js\"></script>\n```\n\n---\n\n# Step 10: Register JS\n\n### `register.js`\n\n```javascript\nconst form =\ndocument.getElementById(\n\"registerForm\"\n);\n\nform.addEventListener(\n\"submit\",\nasync(e)=>{\n\ne.preventDefault();\n\nconst data = {\n\nname:\ndocument.getElementById(\"name\").value,\n\nemail:\ndocument.getElementById(\"email\").value,\n\npassword:\ndocument.getElementById(\"password\").value,\n\nrole:\ndocument.getElementById(\"role\").value\n\n};\n\nconst res = await fetch(\n\"http://localhost:5000/api/auth/register\",\n{\nmethod:\"POST\",\n\nheaders:{\n\"Content-Type\":\n\"application/json\"\n},\n\nbody:JSON.stringify(data)\n}\n);\n\nconst result =\nawait res.json();\n\nalert(result.message);\n\n});\n```\n\n---\n\n# Step 11: Login Page\n\n### `login.html`\n\n```html\n<form id=\"loginForm\">\n\n<input\ntype=\"email\"\nid=\"email\"\nplaceholder=\"Email\">\n\n<input\ntype=\"password\"\nid=\"password\"\nplaceholder=\"Password\">\n\n<button>\nLogin\n</button>\n\n</form>\n\n<script src=\"js/login.js\"></script>\n```\n\n---\n\n# Step 12: Login JS\n\n### `login.js`\n\n```javascript\nconst form =\ndocument.getElementById(\n\"loginForm\"\n);\n\nform.addEventListener(\n\"submit\",\nasync(e)=>{\n\ne.preventDefault();\n\nconst data = {\n\nemail:\ndocument.getElementById(\"email\").value,\n\npassword:\ndocument.getElementById(\"password\").value\n\n};\n\nconst res = await fetch(\n\"http://localhost:5000/api/auth/login\",\n{\nmethod:\"POST\",\n\nheaders:{\n\"Content-Type\":\n\"application/json\"\n},\n\nbody:JSON.stringify(data)\n}\n);\n\nconst result =\nawait res.json();\n\nlocalStorage.setItem(\n\"token\",\nresult.token\n);\n\nlocalStorage.setItem(\n\"user\",\nJSON.stringify(result.user)\n);\n\nwindow.location.href =\n\"dashboard.html\";\n\n});\n```\n\n---\n\n# Phase 1 Complete\n\nYou now have:\n\n✅ MongoDB User Collection  \n✅ Password Hashing (`bcrypt`)  \n✅ JWT Authentication  \n✅ Register API  \n✅ Login API  \n✅ Protected Routes  \n✅ HTML Register Page  \n✅ HTML Login Page  \n✅ Token Storage in `localStorage`\n\n### Next Phase (Phase 2)\n\nWe'll build:\n\n1. Disaster Reporting System\n2. Image Upload using Multer\n3. Disaster Database Model\n4. Citizen Dashboard\n5. Disaster Listing Page\n6. Admin Approval System\n\nThis is where the project starts becoming a real disaster management platform.",
+  {},
+  {
+    "_140": 648,
+    "_147": 706,
+    "_35": 707,
+    "_151": 708,
+    "_153": 154,
+    "_156": 157,
+    "_158": 709,
+    "_160": 161
+  },
+  "9b339caa-4514-4519-a963-885d77587158",
+  [
+    634
+  ],
+  {
+    "_358": 359,
+    "_158": 710
+  },
+  1780335176.6807573,
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 704,
+    "_147": 714,
+    "_35": 715,
+    "_151": 716,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 717,
+    "_160": 161
+  },
+  "c77b9684-b08b-4b56-8dc9-c8ca4e7e0f51",
+  [
+    648
+  ],
+  {
+    "_358": 567,
+    "_158": 719
+  },
+  1780335176.6614487,
+  {
+    "_353": 354,
+    "_355": 718
+  },
+  {
+    "_563": 26,
+    "_180": 661,
+    "_182": 183,
+    "_184": 662,
+    "_187": 90,
+    "_47": 48,
+    "_189": 712,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 712,
+    "_147": 723,
+    "_35": 724,
+    "_37": 725,
+    "_151": 726,
+    "_153": 154,
+    "_156": 157,
+    "_158": 727,
+    "_160": 161
+  },
+  "59c565fa-2759-4579-8ea1-8a16209b61b3",
+  [
+    704
+  ],
+  {
+    "_358": 378,
+    "_158": 733
+  },
+  1780335176.026,
+  1780335209.784608,
+  {
+    "_353": 354,
+    "_355": 731
+  },
+  {
+    "_369": 728,
+    "_371": 729,
+    "_180": 661,
+    "_373": -5,
+    "_184": 662,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 730
+  },
+  [],
+  [
+    732
+  ],
+  "build phase 1",
+  {},
+  {
+    "_140": 721,
+    "_147": 737,
+    "_35": 738,
+    "_37": 739,
+    "_151": 740,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 741,
+    "_160": 161,
+    "_162": 163
+  },
+  "ca7967d2-e509-4919-8fa2-e0ebc0239294",
+  [
+    712
+  ],
+  {
+    "_358": 359,
+    "_158": 794
+  },
+  1780148472.56442,
+  1780335024.918378,
+  {
+    "_353": 354,
+    "_355": 792
+  },
+  {
+    "_164": 742,
+    "_166": 26,
+    "_167": 743,
+    "_169": 744,
+    "_171": 745,
+    "_173": 90,
+    "_174": 746,
+    "_176": 747,
+    "_180": 748,
+    "_182": 183,
+    "_184": 749,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 735,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 791
+  },
+  [],
+  [
+    784
+  ],
+  [],
+  {
+    "_192": 750,
+    "_194": 751,
+    "_196": 752,
+    "_198": 753,
+    "_200": 754,
+    "_202": 755,
+    "_204": 756,
+    "_206": 757,
+    "_208": 758,
+    "_210": 759,
+    "_212": 760,
+    "_214": 761,
+    "_216": 762,
+    "_218": 763,
+    "_220": 764,
+    "_222": 765,
+    "_224": 766
+  },
+  [],
+  "5a64688a-ec2d-4b27-8b93-155042029f60",
+  "bc588857-63ad-41fd-ae22-cdb9105d6ff1",
+  {
+    "_140": 783,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 782,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 781,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 780,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 779,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 778,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 777,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 776,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 775,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 774,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 773,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 772,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 771,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 770,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 769,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 768,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 767,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  "rrlg3l",
+  "ii0tke",
+  "cyzs2j",
+  "ngag7v",
+  "j159m7",
+  "xz3trh",
+  "yl1hih",
+  "om8hiw",
+  "0ov558",
+  "8aqgdm",
+  "3a086l",
+  "kqa8rg",
+  "1qg842",
+  "p0nmw7",
+  "qcrbni",
+  "yylbzq",
+  "ljtu9j",
+  {
+    "_275": 276,
+    "_277": -5,
+    "_278": 785,
+    "_280": 786,
+    "_43": 787,
+    "_283": 788,
+    "_285": 286,
+    "_287": 286,
+    "_31": 288,
+    "_34": 289,
+    "_290": 789,
+    "_292": -5,
+    "_293": -5
+  },
+  1133,
+  1182,
+  [],
+  [],
+  {
+    "_34": 289,
+    "_288": 294,
+    "_295": 296,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 790,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [
+    352
+  ],
+  [
+    793
+  ],
+  "Perfect. Since you're building this for your resume and hackathons, we'll build it **properly from scratch**, one module at a time.\n\n# Phase 0: Project Setup\n\n## Step 1: Create Project Folder\n\n```text\nDisasterConnect/\n│\n├── frontend/\n│\n├── backend/\n│\n└── README.md\n```\n\nCreate it manually or run:\n\n```bash\nmkdir DisasterConnect\ncd DisasterConnect\n\nmkdir frontend\nmkdir backend\n```\n\n---\n\n# Step 2: Initialize Backend\n\nMove inside backend:\n\n```bash\ncd backend\nnpm init -y\n```\n\n---\n\n# Step 3: Install Dependencies\n\n```bash\nnpm install express mongoose dotenv cors bcryptjs jsonwebtoken multer socket.io\n```\n\nInstall development dependency:\n\n```bash\nnpm install -D nodemon\n```\n\n---\n\n# Step 4: Backend Folder Structure\n\nCreate:\n\n```text\nbackend/\n│\n├── config/\n│   └── db.js\n│\n├── controllers/\n│\n├── middleware/\n│\n├── models/\n│\n├── routes/\n│\n├── uploads/\n│\n├── .env\n│\n├── server.js\n│\n└── package.json\n```\n\n---\n\n# Step 5: Configure package.json\n\nReplace scripts with:\n\n```json\n{\n  \"scripts\": {\n    \"start\": \"node server.js\",\n    \"dev\": \"nodemon server.js\"\n  }\n}\n```\n\n---\n\n# Step 6: Create MongoDB Atlas Database\n\nCreate a free account on:\n\nurlMongoDB Atlashttps://www.mongodb.com/atlas\n\nThen:\n\n1. Create Cluster\n2. Create Database User\n3. Allow IP Access\n4. Copy Connection String\n\nExample:\n\n```text\nmongodb+srv://username:password@cluster.mongodb.net/disasterdb\n```\n\n---\n\n# Step 7: Create .env File\n\n```env\nPORT=5000\n\nMONGO_URI=YOUR_MONGODB_URI\n\nJWT_SECRET=disastersecret123\n```\n\n---\n\n# Step 8: Database Connection\n\n### config/db.js\n\n```javascript\nconst mongoose = require(\"mongoose\");\n\nconst connectDB = async () => {\n  try {\n    await mongoose.connect(process.env.MONGO_URI);\n\n    console.log(\"MongoDB Connected\");\n  } catch (error) {\n    console.log(error.message);\n    process.exit(1);\n  }\n};\n\nmodule.exports = connectDB;\n```\n\n---\n\n# Step 9: Create Basic Server\n\n### server.js\n\n```javascript\nconst express = require(\"express\");\nconst dotenv = require(\"dotenv\");\nconst cors = require(\"cors\");\n\nconst connectDB = require(\"./config/db\");\n\ndotenv.config();\n\nconnectDB();\n\nconst app = express();\n\napp.use(cors());\napp.use(express.json());\n\napp.get(\"/\", (req, res) => {\n  res.send(\"DisasterConnect API Running\");\n});\n\nconst PORT = process.env.PORT || 5000;\n\napp.listen(PORT, () => {\n  console.log(`Server running on ${PORT}`);\n});\n```\n\n---\n\n# Step 10: Run Server\n\n```bash\nnpm run dev\n```\n\nExpected:\n\n```text\nMongoDB Connected\nServer running on 5000\n```\n\nVisit:\n\n```text\nhttp://localhost:5000\n```\n\nOutput:\n\n```text\nDisasterConnect API Running\n```\n\n---\n\n# Step 11: Create Frontend Structure\n\n```text\nfrontend/\n│\n├── index.html\n│\n├── login.html\n│\n├── register.html\n│\n├── dashboard.html\n│\n│\n├── css/\n│   └── style.css\n│\n└── js/\n    ├── login.js\n    ├── register.js\n    ├── dashboard.js\n    └── api.js\n```\n\n---\n\n# Step 12: Create Home Page\n\n### frontend/index.html\n\n```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>DisasterConnect</title>\n  <link rel=\"stylesheet\" href=\"css/style.css\">\n</head>\n\n<body>\n\n<h1>DisasterConnect</h1>\n\n<p>\nReal-Time Disaster Management Platform\n</p>\n\n<a href=\"login.html\">\n<button>Login</button>\n</a>\n\n<a href=\"register.html\">\n<button>Register</button>\n</a>\n\n</body>\n</html>\n```\n\n---\n\n## Next Module\n\nAfter you finish these setup steps and confirm everything runs correctly, we'll build:\n\n### Phase 1 – Authentication System\n\n- User Model\n- Register API\n- Login API\n- Password Hashing\n- JWT Authentication\n- Register Page\n- Login Page\n- Protected Dashboard\n\nThis is the foundation for the entire project. Once authentication works, we can move to disaster reporting and SOS features.",
+  {},
+  {
+    "_140": 735,
+    "_147": 798,
+    "_35": 799,
+    "_151": 800,
+    "_153": 154,
+    "_156": 157,
+    "_158": 801,
+    "_160": 161
+  },
+  "e752eff6-c324-4007-bda4-6648f03db6b3",
+  [
+    721
+  ],
+  {
+    "_358": 359,
+    "_158": 802
+  },
+  1780148472.5650992,
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 796,
+    "_147": 806,
+    "_35": 807,
+    "_37": 808,
+    "_151": 809,
+    "_153": 154,
+    "_156": 157,
+    "_158": 810,
+    "_160": 161
+  },
+  "0fbe08e0-9a8e-4be3-b1ae-54028d91bc54",
+  [
+    735
+  ],
+  {
+    "_358": 378,
+    "_158": 816
+  },
+  1780148471.584,
+  1780148491.04232,
+  {
+    "_353": 354,
+    "_355": 814
+  },
+  {
+    "_369": 811,
+    "_371": 812,
+    "_180": 748,
+    "_373": -5,
+    "_184": 749,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 813
+  },
+  [],
+  [
+    815
+  ],
+  "okay so lets start building this project from scratch",
+  {},
+  {
+    "_140": 804,
+    "_147": 820,
+    "_35": 821,
+    "_151": 822,
+    "_153": 154,
+    "_156": 561,
+    "_158": 823,
+    "_160": 161
+  },
+  "00f1675e-fac7-43ef-824a-b1fda5dff212",
+  [
+    796
+  ],
+  {
+    "_358": 567,
+    "_158": 825
+  },
+  1780148472.383236,
+  {
+    "_353": 354,
+    "_355": 824
+  },
+  {
+    "_180": 748,
+    "_373": -5,
+    "_184": 749,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 818,
+    "_147": 829,
+    "_35": 830,
+    "_151": 831,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 832,
+    "_160": 161,
+    "_162": 163
+  },
+  "de66c152-e8f0-4cec-ace9-2517a4cb16bf",
+  [
+    804
+  ],
+  {
+    "_358": 359,
+    "_158": 872
+  },
+  1780148308.274854,
+  {
+    "_353": 354,
+    "_355": 870
+  },
+  {
+    "_164": 833,
+    "_166": 26,
+    "_167": 834,
+    "_169": 835,
+    "_171": 836,
+    "_173": 90,
+    "_174": 837,
+    "_176": 838,
+    "_180": 839,
+    "_182": 183,
+    "_184": 840,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 827,
+    "_841": 842,
+    "_843": 844,
+    "_845": 846,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 869
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 847,
+    "_194": 848,
+    "_196": 849,
+    "_198": 850,
+    "_200": 851,
+    "_202": 852,
+    "_204": 853,
+    "_206": 854,
+    "_208": 855,
+    "_210": 856,
+    "_212": 857
+  },
+  [],
+  "40582646-3532-4754-be1c-50e8f6785039",
+  "911d8573-814f-4e88-9cc9-c6cd6a66b3eb",
+  "branching_from_conversation_id",
+  "6a1ae6df-67d4-8321-9bb0-acfff817dc04",
+  "branching_from_conversation_title",
+  "Branch · Branch · Full-Stack Hackathon Projects",
+  "branching_from_conversation_owner",
+  "user-DcAQ52tHOwn9WI1LVlvOCbJA",
+  {
+    "_140": 868,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 867,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 866,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 865,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 864,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 863,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 862,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 861,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 860,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 859,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 858,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "r334jm",
+  "z4ikni",
+  "4unsru",
+  "hxhwrd",
+  "urh2js",
+  "bk9scq",
+  "44vqn4",
+  "es7t91",
+  "zgj65z",
+  "k21xgv",
+  "vd5s3s",
+  [
+    352
+  ],
+  [
+    871
+  ],
+  "That's a strong plan. If you're adding all three priority levels, you'll end up with a project that looks closer to a startup product than a typical student project.\n\n# Final Project Scope\n\n## Project Name\n**DisasterConnect – AI-Powered Real-Time Disaster Management Platform**\n\n---\n\n## Module 1: Authentication\n\n### Citizen\n- Register\n- Login\n- Edit Profile\n\n### Volunteer\n- Register\n- Login\n- Update Availability\n\n### Admin\n- Login\n- Manage Entire System\n\n---\n\n## Module 2: Disaster Reporting\n\nUsers can report:\n\n- Flood\n- Fire\n- Earthquake\n- Cyclone\n- Landslide\n- Building Collapse\n\nFields:\n\n```text\nTitle\nDescription\nLocation\nPhoto\nSeverity\nDate & Time\n```\n\n---\n\n## Module 3: SOS Emergency System\n\nFeatures:\n\n- One-click SOS\n- Current GPS location\n- Real-time alert\n- Volunteer assignment\n- Rescue status tracking\n\nStatuses:\n\n```text\nPending\nAssigned\nIn Progress\nRescued\nClosed\n```\n\n---\n\n## Module 4: Live Disaster Map\n\nUse:\n\n- Leaflet.js\n- OpenStreetMap\n\nShow:\n\n- Active disasters\n- SOS requests\n- Volunteers\n- Shelters\n- Hospitals\n\nReal-time updates via Socket.io.\n\n---\n\n## Module 5: Volunteer Management\n\nVolunteer can:\n\n- View nearby emergencies\n- Accept rescue missions\n- Update mission status\n- Share live location\n\nAdmin can:\n\n- Approve volunteers\n- Track volunteer activity\n- Assign volunteers manually\n\n---\n\n## Module 6: Resource Allocation\n\nResources:\n\n```text\nFood\nWater\nMedicine\nBlankets\nRescue Boats\nAmbulances\n```\n\nAdmin can:\n\n- Add resources\n- Allocate resources\n- Track inventory\n\n---\n\n## Module 7: Shelter Management\n\nStore:\n\n```text\nShelter Name\nCapacity\nAvailable Beds\nLocation\nContact Number\n```\n\nCitizens can locate the nearest shelter.\n\n---\n\n# Priority 1 Features\n\n### Image Upload\n\nUse:\n\n- Multer\n- Cloudinary (recommended)\n\nUsers upload disaster photos.\n\n---\n\n### Real-Time Notifications\n\nSocket.io events:\n\n```javascript\nnew-disaster\nnew-sos\nvolunteer-assigned\nresource-updated\n```\n\n---\n\n### Volunteer Assignment\n\nAdmin clicks:\n\n```text\nAssign Volunteer\n```\n\nVolunteer receives notification instantly.\n\n---\n\n# Priority 2 Features\n\n## Admin Dashboard\n\nStatistics:\n\n```text\nTotal Disasters\nActive SOS\nVolunteers Online\nResources Available\nShelter Occupancy\n```\n\n---\n\n## Resource Management\n\nTrack:\n\n```text\nStock Available\nStock Used\nStock Remaining\n```\n\n---\n\n## Shelter Management\n\nAdmin can:\n\n```text\nAdd Shelter\nEdit Shelter\nDelete Shelter\n```\n\n---\n\n# Priority 3 Features\n\n## AI Disaster Image Classification\n\nModel predicts:\n\n```text\nFlood\nFire\nEarthquake Damage\nCyclone Damage\n```\n\nSuggested tools:\n\n- Python\n- TensorFlow\n- CNN\n\n---\n\n## Weather Alerts\n\nIntegrate weather APIs to warn users about:\n- Heavy rain\n- Cyclones\n- Heatwaves\n- Flood risks\n\n---\n\n## Email Notifications\n\nUse:\n\n- Nodemailer\n\nSend:\n- SOS confirmations\n- Volunteer assignments\n- Disaster alerts\n\n---\n\n# Database Collections\n\n```text\nusers\ndisasters\nsos_requests\nvolunteers\nresources\nshelters\nnotifications\nweather_alerts\n```\n\n---\n\n# Technologies\n\n### Frontend\n- HTML\n- CSS\n- JavaScript\n- Leaflet.js\n- Socket.io Client\n\n### Backend\n- Node.js\n- Express.js\n- Socket.io\n- JWT\n- Multer\n\n### Database\n- MongoDB Atlas\n\n### AI\n- Python\n- TensorFlow\n- OpenCV\n\n---\n\n# Resume Description\n\n> Developed a full-stack AI-powered disaster management platform using HTML, CSS, JavaScript, Node.js, Express, MongoDB, Socket.io, Leaflet Maps, and TensorFlow. Implemented real-time SOS alerts, live geolocation tracking, volunteer coordination, resource allocation, shelter management, image-based disaster classification, weather alerts, and emergency notification systems.\n\nThis is substantial enough for:\n- Final-year project\n- Hackathons\n- Software engineering internships\n- Full-stack developer interviews\n- Backend developer interviews\n- Entry-level AI/ML roles\n\nA practical development timeline would be:\n\n**Week 1:** Authentication + Database  \n**Week 2:** Disaster Reporting + Image Upload  \n**Week 3:** SOS + Socket.io  \n**Week 4:** Live Map + Volunteer Management  \n**Week 5:** Resource & Shelter Modules  \n**Week 6:** AI Classification + Notifications + Deployment\n\nThis sequence keeps the project usable at every stage while gradually adding advanced features.",
+  {},
+  {
+    "_140": 827,
+    "_147": 876,
+    "_35": 877,
+    "_151": 878,
+    "_153": 154,
+    "_156": 157,
+    "_158": 879,
+    "_160": 161
+  },
+  "ee6c2ce9-1be5-4a66-b848-c37e1d9a16a4",
+  [
+    818
+  ],
+  {
+    "_358": 359,
+    "_158": 880
+  },
+  1780148308.244253,
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 874,
+    "_147": 884,
+    "_35": 885,
+    "_37": 886,
+    "_151": 887,
+    "_153": 154,
+    "_156": 157,
+    "_158": 888,
+    "_160": 161
+  },
+  "808f6d65-e0a7-498e-9b46-a5d99e7ecff9",
+  [
+    827
+  ],
+  {
+    "_358": 378,
+    "_158": 894
+  },
+  1780148307.362,
+  1780148327.600927,
+  {
+    "_353": 354,
+    "_355": 892
+  },
+  {
+    "_369": 889,
+    "_371": 890,
+    "_180": 839,
+    "_373": -5,
+    "_184": 840,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 891
+  },
+  [],
+  [
+    893
+  ],
+  "i will add all three priorities",
+  {},
+  {
+    "_140": 882,
+    "_147": 898,
+    "_35": 899,
+    "_151": 900,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 901,
+    "_160": 161,
+    "_162": 163
+  },
+  "d6c99c02-4c9c-4612-8c14-57f9b2892924",
+  [
+    874
+  ],
+  {
+    "_358": 359,
+    "_158": 912
+  },
+  1780147950.05086,
+  {
+    "_353": 354,
+    "_355": 910
+  },
+  {
+    "_167": 902,
+    "_169": 903,
+    "_171": 904,
+    "_173": 90,
+    "_905": 906,
+    "_176": 907,
+    "_180": 908,
+    "_182": 183,
+    "_184": 909,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 896,
+    "_190": 10
+  },
+  [],
+  [],
+  [],
+  "paragen_ui_treatment",
+  "default",
+  [],
+  "103c821e-f163-4f51-ba8d-e38756d1b66c",
+  "96b2c161-8d3e-48e8-b11e-6d0eb3541934",
+  [
+    911
+  ],
+  "That's completely fine. For a hackathon and resume project, **HTML + CSS + JavaScript + Node.js + MongoDB** is enough if the project works well and demonstrates real functionality.\n\n### Updated Tech Stack\n\n#### Frontend\n- HTML5\n- CSS3\n- JavaScript (Vanilla JS)\n- Leaflet.js (Maps)\n- Socket.io Client\n\n#### Backend\n- Node.js\n- Express.js\n- Socket.io\n- JWT Authentication\n\n#### Database\n- MongoDB Atlas\n- Mongoose\n\n#### APIs\n- Browser Geolocation API\n- OpenStreetMap + Leaflet\n\n---\n\n# Simpler Project Structure\n\n```text\ndisaster-management/\n│\n├── frontend/\n│   ├── index.html\n│   ├── login.html\n│   ├── register.html\n│   ├── dashboard.html\n│   ├── sos.html\n│   ├── map.html\n│   │\n│   ├── css/\n│   │   └── style.css\n│   │\n│   ├── js/\n│   │   ├── login.js\n│   │   ├── register.js\n│   │   ├── dashboard.js\n│   │   ├── map.js\n│   │   └── socket.js\n│\n├── backend/\n│   ├── models/\n│   ├── routes/\n│   ├── controllers/\n│   ├── middleware/\n│   ├── config/\n│   ├── server.js\n│   └── package.json\n│\n└── README.md\n```\n\n---\n\n# Pages You Need\n\n### 1. Home Page\n`index.html`\n\nFeatures:\n- Project introduction\n- Disaster statistics\n- Emergency button\n- Login/Register\n\n---\n\n### 2. Register Page\n\n`register.html`\n\nFields:\n\n```text\nName\nEmail\nPassword\nRole\n\nCitizen\nVolunteer\n```\n\n---\n\n### 3. Login Page\n\n`login.html`\n\nStores JWT token in:\n\n```javascript\nlocalStorage\n```\n\n---\n\n### 4. Dashboard\n\n`dashboard.html`\n\nCitizen can:\n\n- Report Disaster\n- Send SOS\n- View Reports\n\nVolunteer can:\n\n- View SOS Requests\n- Accept Rescue Tasks\n\n---\n\n### 5. Live Map\n\n`map.html`\n\nShows:\n\n- Disaster locations\n- SOS locations\n- Shelters\n\nUsing Leaflet:\n\n```html\n<link rel=\"stylesheet\"\nhref=\"https://unpkg.com/leaflet/dist/leaflet.css\">\n\n<script src=\"https://unpkg.com/leaflet/dist/leaflet.js\"></script>\n```\n\n---\n\n# Features to Build\n\n## Phase 1\n\n### User Authentication\n\nBackend APIs:\n\n```text\nPOST /register\nPOST /login\n```\n\n---\n\n### Disaster Reporting\n\nForm:\n\n```text\nDisaster Type\nDescription\nLocation\nImage\n```\n\nAPI:\n\n```text\nPOST /disaster\n```\n\n---\n\n### SOS Button\n\nOne click:\n\n```javascript\nnavigator.geolocation.getCurrentPosition()\n```\n\nSend location to server.\n\nAPI:\n\n```text\nPOST /sos\n```\n\n---\n\n### Real-Time SOS\n\nSocket.io\n\nCitizen sends SOS:\n\n```javascript\nsocket.emit(\"sos-alert\", data);\n```\n\nVolunteer instantly receives:\n\n```javascript\nsocket.on(\"new-sos\");\n```\n\n---\n\n### Live Disaster Map\n\nMarkers:\n\n```text\nFlood\nFire\nEarthquake\nSOS\nShelter\n```\n\nUpdated automatically.\n\n---\n\n# Resume-Friendly Features\n\nAdd these after the basic version works:\n\n### Priority 1\n- Image upload\n- Real-time notifications\n- Volunteer assignment\n\n### Priority 2\n- Admin dashboard\n- Resource management\n- Shelter management\n\n### Priority 3\n- AI disaster image classification\n- Weather alerts\n- SMS/email notifications\n\n---\n\n## My recommendation\n\nFor a 4th-year resume project, build this in order:\n\n1. Node.js + MongoDB backend\n2. HTML/CSS/JS authentication\n3. Disaster reporting\n4. SOS system\n5. Leaflet live map\n6. Socket.io real-time updates\n\nThis gives you a strong **full-stack MERN-like project (without React)** that is much easier to complete and explain in interviews.",
+  {},
+  {
+    "_140": 896,
+    "_147": 916,
+    "_35": 917,
+    "_151": 918,
+    "_153": 154,
+    "_156": 157,
+    "_158": 919,
+    "_160": 161
+  },
+  "a3f7e6aa-419b-4a6e-84a3-af82d5b0cf1f",
+  [
+    882
+  ],
+  {
+    "_358": 359,
+    "_158": 920
+  },
+  1780147950.0577188,
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 914,
+    "_147": 924,
+    "_35": 925,
+    "_37": 926,
+    "_151": 927,
+    "_153": 154,
+    "_156": 157,
+    "_158": 928,
+    "_160": 161
+  },
+  "83a0c589-547c-4739-a30a-bbffc2847b62",
+  [
+    896
+  ],
+  {
+    "_358": 378,
+    "_158": 934
+  },
+  1780147949.057,
+  1780147969.327244,
+  {
+    "_353": 354,
+    "_355": 932
+  },
+  {
+    "_369": 929,
+    "_371": 930,
+    "_180": 908,
+    "_373": -5,
+    "_184": 909,
+    "_173": 90,
+    "_905": 906,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 931
+  },
+  [],
+  [
+    933
+  ],
+  "i just want html css and java script in front end no react or axios",
+  {},
+  {
+    "_140": 922,
+    "_147": 938,
+    "_35": 939,
+    "_151": 940,
+    "_153": 154,
+    "_156": 561,
+    "_158": 941,
+    "_160": 161
+  },
+  "75b07d4a-839d-4d42-a13b-78304fe1bef6",
+  [
+    914
+  ],
+  {
+    "_358": 567,
+    "_158": 943
+  },
+  1780147949.828541,
+  {
+    "_353": 354,
+    "_355": 942
+  },
+  {
+    "_180": 908,
+    "_373": -5,
+    "_184": 909,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 936,
+    "_147": 947,
+    "_35": 948,
+    "_151": 949,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 950,
+    "_160": 161,
+    "_162": 163
+  },
+  "83718416-8cba-45cd-a9df-10e9d0a0290b",
+  [
+    922
+  ],
+  {
+    "_358": 359,
+    "_158": 993
+  },
+  1780147837.20272,
+  {
+    "_353": 354,
+    "_355": 991
+  },
+  {
+    "_164": 951,
+    "_166": 26,
+    "_167": 952,
+    "_169": 953,
+    "_171": 954,
+    "_173": 90,
+    "_174": 955,
+    "_176": 956,
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 945,
+    "_845": 846,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 990
+  },
+  [],
+  [
+    983
+  ],
+  [],
+  {
+    "_192": 959,
+    "_194": 960,
+    "_196": 961,
+    "_198": 962,
+    "_200": 963,
+    "_202": 964,
+    "_204": 965,
+    "_206": 966,
+    "_208": 967,
+    "_210": 968,
+    "_212": 969,
+    "_214": 970
+  },
+  [],
+  "7daee55e-6aa2-4da3-aa55-5df09c313350",
+  "911cf2b4-703e-4d93-8639-8ea574836561",
+  {
+    "_140": 982,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 981,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 980,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 979,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 978,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 977,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 976,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 975,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 974,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 973,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 972,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 971,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  "nhsi6v",
+  "ph95tl",
+  "ofb1ss",
+  "nl75h4",
+  "wpu913",
+  "1wy3tv",
+  "bgh1h6",
+  "pcrvrb",
+  "tvwh5a",
+  "zg8zsg",
+  "gsmgnc",
+  "vjrl23",
+  {
+    "_275": 338,
+    "_277": -5,
+    "_278": 984,
+    "_280": 985,
+    "_43": 986,
+    "_283": 987,
+    "_285": 343,
+    "_287": 343,
+    "_31": 288,
+    "_34": 344,
+    "_290": 988,
+    "_292": -5,
+    "_293": -5
+  },
+  2905,
+  2960,
+  [],
+  [],
+  {
+    "_34": 344,
+    "_288": 346,
+    "_295": 347,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 989,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [
+    352
+  ],
+  [
+    992
+  ],
+  "Excellent choice. A **Real-Time Disaster Management Platform** is a strong hackathon and resume project because it combines:\n\n- Full Stack Development\n- Real-Time Communication\n- Maps & Geolocation\n- Database Design\n- Emergency Response Use Cases\n\n---\n\n# Final Project Architecture\n\n## Users\n\n### 1. Citizen\n- Register/Login\n- Report disaster\n- Send SOS\n- View nearby shelters\n- View disaster alerts\n\n### 2. Volunteer\n- Register/Login\n- Accept rescue requests\n- Update rescue status\n- Share live location\n\n### 3. Admin\n- Manage reports\n- Allocate resources\n- Verify disasters\n- Monitor live map\n\n---\n\n# Tech Stack\n\n## Frontend\n- React.js\n- React Router\n- Axios\n- Socket.io Client\n- Leaflet Maps\n\n## Backend\n- Node.js\n- Express.js\n- Socket.io\n- JWT Authentication\n\n## Database\n- MongoDB\n- Mongoose\n\n## APIs\n- OpenStreetMap + Leaflet\n- Browser Geolocation API\n\n## Deployment\n- Frontend: Vercel\n- Backend: Render\n- Database: MongoDB Atlas\n\n---\n\n# Project Features\n\n## Phase 1 (MVP)\n\n### Authentication\n- Register\n- Login\n- JWT\n\n### Disaster Reporting\nUser can submit:\n\n- Disaster Type\n  - Flood\n  - Earthquake\n  - Fire\n  - Cyclone\n\n- Description\n\n- Location\n\n- Image Upload\n\nStored in MongoDB.\n\n---\n\n### SOS Alert\n\nCitizen clicks:\n\n\"Send Emergency SOS\"\n\nBackend stores:\n\n```json\n{\n  \"userId\": \"123\",\n  \"latitude\": 22.57,\n  \"longitude\": 88.36,\n  \"status\": \"pending\"\n}\n```\n\n---\n\n### Live Map\n\nDisplay:\n\n- Disaster locations\n- SOS requests\n- Shelters\n\nUsing:\n\n```text\nLeaflet + OpenStreetMap\n```\n\n---\n\n### Volunteer Dashboard\n\nVolunteer sees:\n\n```text\nSOS #102\nLocation: Salt Lake\nDistance: 1.5 km\n\n[Accept]\n```\n\n---\n\n### Real-Time Updates\n\nSocket.io events:\n\n```javascript\nnew-disaster\nnew-sos\nvolunteer-assigned\nrescue-completed\n```\n\nNo page refresh needed.\n\n---\n\n# Database Design\n\n## User Collection\n\n```javascript\n{\n  name,\n  email,\n  password,\n  role\n}\n```\n\nRole:\n\n```text\ncitizen\nvolunteer\nadmin\n```\n\n---\n\n## Disaster Collection\n\n```javascript\n{\n  title,\n  description,\n  type,\n  latitude,\n  longitude,\n  image,\n  createdBy,\n  status\n}\n```\n\n---\n\n## SOS Collection\n\n```javascript\n{\n  userId,\n  latitude,\n  longitude,\n  volunteerAssigned,\n  status\n}\n```\n\n---\n\n## Shelter Collection\n\n```javascript\n{\n  name,\n  address,\n  latitude,\n  longitude,\n  capacity\n}\n```\n\n---\n\n# Folder Structure\n\n```text\ndisaster-management/\n│\n├── client/\n│   ├── src/\n│   │   ├── pages/\n│   │   ├── components/\n│   │   ├── services/\n│   │   ├── context/\n│   │   └── App.jsx\n│\n├── server/\n│   ├── controllers/\n│   ├── routes/\n│   ├── middleware/\n│   ├── models/\n│   ├── socket/\n│   ├── config/\n│   └── server.js\n│\n├── uploads/\n│\n├── README.md\n│\n└── package.json\n```\n\n---\n\n# Hackathon Winning Features (Add Later)\n\n### AI Disaster Severity Detection\n\nUser uploads image:\n\n```text\nFlood image\n↓\nCNN Model\n↓\nSeverity: High\n```\n\n---\n\n### Crowd Density Analysis\n\nEstimate affected people.\n\n---\n\n### Weather Integration\n\nGet alerts from:\n\nurlOpenWeatherMap APIhttps://openweathermap.org/api\n\n---\n\n### AI Resource Allocation\n\nSuggest:\n\n```text\nNeed:\n3 Ambulances\n2 Boats\n10 Volunteers\n```\n\nbased on reports.\n\n---\n\n# Resume Title\n\n**DisasterConnect: Real-Time Disaster Management & Emergency Response Platform**\n\n### Resume Description\n\n> Built a full-stack real-time disaster management platform using React, Node.js, Express, MongoDB, Socket.io, and Leaflet Maps. Implemented SOS alerts, disaster reporting, volunteer management, live geolocation tracking, and real-time emergency communication to assist disaster response and resource coordination.\n\n---\n\nFor a 48-hour hackathon, I would build this in **4 phases**:\n\n1. Authentication + MongoDB\n2. Disaster Reporting\n3. Live Maps\n4. Socket.io Real-Time SOS System\n\nThat gives you a working, demo-ready project before adding advanced AI features.",
+  {},
+  {
+    "_140": 945,
+    "_147": 997,
+    "_35": 998,
+    "_151": 999,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1000,
+    "_160": 161
+  },
+  "21d54f14-3597-4ac5-b475-7d4a3e8bd6fe",
+  [
+    936
+  ],
+  {
+    "_358": 567,
+    "_158": 1002
+  },
+  1780147837.2130644,
+  {
+    "_353": 354,
+    "_355": 1001
+  },
+  {
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_189": 995,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 995,
+    "_147": 1006,
+    "_35": 1007,
+    "_151": 1008,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1009,
+    "_160": 161
+  },
+  "08b52eda-b2b0-460f-9d3c-1459645cb0b7",
+  [
+    945
+  ],
+  {
+    "_358": 567,
+    "_158": 1011
+  },
+  1780147837.212515,
+  {
+    "_353": 354,
+    "_355": 1010
+  },
+  {
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_189": 1004,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1004,
+    "_147": 1015,
+    "_35": 1016,
+    "_151": 1017,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1018,
+    "_160": 161
+  },
+  "9bdd1c0e-fa2d-43ce-bfdc-d7428a5d4406",
+  [
+    995
+  ],
+  {
+    "_358": 359,
+    "_158": 1019
+  },
+  1780147837.2109854,
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 1013,
+    "_147": 1023,
+    "_35": 1024,
+    "_151": 1025,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1026,
+    "_160": 161
+  },
+  "a8876479-8407-4d8a-a475-ff358661ac7e",
+  [
+    1004
+  ],
+  {
+    "_358": 567,
+    "_158": 1028
+  },
+  1780147837.156704,
+  {
+    "_353": 354,
+    "_355": 1027
+  },
+  {
+    "_563": 26,
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_189": 1021,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1021,
+    "_147": 1032,
+    "_35": 1033,
+    "_37": 1034,
+    "_151": 1035,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1036,
+    "_160": 161
+  },
+  "fbf6e4b9-70bc-4c58-87b6-956a6f306330",
+  [
+    1013
+  ],
+  {
+    "_358": 378,
+    "_158": 1042
+  },
+  1780147836.338,
+  1780147859.237654,
+  {
+    "_353": 354,
+    "_355": 1040
+  },
+  {
+    "_369": 1037,
+    "_371": 1038,
+    "_180": 957,
+    "_373": -5,
+    "_184": 958,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1039
+  },
+  [],
+  [
+    1041
+  ],
+  "5. Real-Time Disaster Management Platform ⭐⭐⭐⭐⭐\n\nFeatures\n\nEmergency reporting\nLive location tracking\nVolunteer management\nResource allocation\nSOS alerts\n\nTech\n\nMERN\nSocket.io\nMaps API i want to build this project",
+  {},
+  {
+    "_140": 1030,
+    "_147": 1046,
+    "_35": 1047,
+    "_151": 1048,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1049,
+    "_160": 161
+  },
+  "92cfe89e-e749-4eff-a124-b7db8dedffd0",
+  [
+    1021
+  ],
+  {
+    "_358": 567,
+    "_158": 1051
+  },
+  1780147837.024353,
+  {
+    "_353": 354,
+    "_355": 1050
+  },
+  {
+    "_180": 957,
+    "_373": -5,
+    "_184": 958,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1044,
+    "_147": 1055,
+    "_35": 1056,
+    "_37": 1057,
+    "_151": 1058,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1059,
+    "_160": 161,
+    "_162": 163
+  },
+  "cf06caf6-354d-4718-95cd-bce71121c52a",
+  [
+    1030
+  ],
+  {
+    "_358": 359,
+    "_158": 1068
+  },
+  1780147526.23078,
+  1780147799.489437,
+  {
+    "_353": 354,
+    "_355": 1066
+  },
+  {
+    "_167": 1060,
+    "_169": 1061,
+    "_171": 1062,
+    "_173": 90,
+    "_176": 1063,
+    "_180": 1064,
+    "_182": 183,
+    "_184": 1065,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 1053,
+    "_845": 846,
+    "_190": 10
+  },
+  [],
+  [],
+  [],
+  [],
+  "2fee2319-451b-48e6-8a35-bda415ba8aa7",
+  "d5b9c40e-d7d0-4141-aba5-b0c3c2e53b0a",
+  [
+    1067
+  ],
+  "For a **4th-year CSE student**, the best projects are not just technically impressive—they should solve a real problem, use modern technologies, and give you something substantial to discuss in interviews and hackathons.\n\n## Top Full-Stack Project Ideas for Resume + Hackathons\n\n### 1. AI-Powered Fake News & Deepfake Detection Platform ⭐⭐⭐⭐⭐\n**Tech Stack**\n- Frontend: React\n- Backend: Node.js + Express\n- Database: MongoDB\n- ML: Python, Scikit-learn, Transformers, CNN\n- Authentication: JWT\n\n**Features**\n- News article fake/real detection\n- Image deepfake detection\n- Source credibility scoring\n- User dashboard\n- History of analyzed content\n- Admin panel\n\n**Why recruiters like it**\n- NLP + Computer Vision + Full Stack\n- Real-world application\n- Trending AI topic\n\n---\n\n### 2. AI Interview Preparation Platform ⭐⭐⭐⭐⭐\n**Tech Stack**\n- React\n- Node.js\n- MongoDB\n- OpenAI/Gemini API\n- Speech Recognition\n\n**Features**\n- AI-generated interview questions\n- Voice-based mock interviews\n- Resume analysis\n- Feedback and scoring\n- Performance analytics\n\n**Hackathon value**\nVery high because judges can interact with it immediately.\n\n---\n\n### 3. Smart Placement Management System ⭐⭐⭐⭐⭐\n**Tech Stack**\n- MERN Stack\n- JWT\n- Cloudinary\n\n**Features**\n- Student profiles\n- Resume uploads\n- Job applications\n- Company dashboard\n- Placement analytics\n- Admin portal\n\n**Good for**\nCampus placement and final-year projects.\n\n---\n\n### 4. AI Study Assistant for Students ⭐⭐⭐⭐⭐\n**Features**\n- Upload PDFs\n- AI summarizes notes\n- Quiz generation\n- Flashcard generation\n- Doubt-solving chatbot\n\n**Tech**\n- React\n- Node\n- MongoDB\n- LangChain\n- Gemini/OpenAI\n\n---\n\n### 5. Real-Time Disaster Management Platform ⭐⭐⭐⭐⭐\n**Features**\n- Emergency reporting\n- Live location tracking\n- Volunteer management\n- Resource allocation\n- SOS alerts\n\n**Tech**\n- MERN\n- Socket.io\n- Maps API\n\n---\n\n### 6. Healthcare Appointment & Prediction System ⭐⭐⭐⭐\n**Features**\n- Doctor appointments\n- Symptom prediction\n- Medical report storage\n- Chat support\n\n**Tech**\n- MERN\n- ML models\n\n---\n\n### 7. Personal Finance & Expense Tracker with AI ⭐⭐⭐⭐\n**Features**\n- Expense tracking\n- Budget prediction\n- Spending analytics\n- Bill reminders\n\n**Tech**\n- React\n- Node.js\n- MongoDB\n- ML forecasting\n\n---\n\n## Best Choice for You\n\nSince you've already shown interest in Fake News Detection and want a strong resume project:\n\n### Project Title\n**AI-Powered Fake News & Deepfake Detection System**\n\n### Modules\n1. User Authentication\n2. Fake News Detection\n3. Deepfake Image Detection\n4. Source Credibility Checker\n5. User Dashboard\n6. Analysis History\n7. Admin Dashboard\n\n### Tech Stack\n- React\n- Node.js\n- Express\n- MongoDB\n- Python\n- Scikit-learn\n- TensorFlow\n- JWT\n- Cloudinary\n\n### Resume Impact\nThis project demonstrates:\n- Full-Stack Development\n- Machine Learning\n- NLP\n- Computer Vision\n- Database Design\n- Authentication & Security\n- API Development\n\nThat's a combination many recruiters and hackathon judges find compelling.\n\nIf your goal is **maximum resume value and hackathon winning potential**, I'd rank them:\n\n1. AI Fake News & Deepfake Detection\n2. AI Interview Platform\n3. AI Study Assistant\n4. Disaster Management System\n5. Placement Management System\n\nAmong these, the **AI Study Assistant** and **AI Fake News & Deepfake Detection** are the strongest choices for showcasing both full-stack and AI skills.",
+  {},
+  {
+    "_140": 1053,
+    "_147": 1072,
+    "_35": 1073,
+    "_151": 1074,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1075,
+    "_160": 161
+  },
+  "1b4fe153-bc4d-4561-85be-045ce44948fd",
+  [
+    1044
+  ],
+  {
+    "_358": 359,
+    "_158": 1076
+  },
+  1780147526.2349539,
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 1070,
+    "_147": 1080,
+    "_35": 1081,
+    "_37": 1082,
+    "_151": 1083,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1084,
+    "_160": 161
+  },
+  "3b110e9d-a9b4-43f5-8f25-957372eb8c6d",
+  [
+    1053
+  ],
+  {
+    "_358": 378,
+    "_158": 1090
+  },
+  1780147525.29,
+  1780147545.873496,
+  {
+    "_353": 354,
+    "_355": 1088
+  },
+  {
+    "_369": 1085,
+    "_371": 1086,
+    "_180": 1064,
+    "_373": -5,
+    "_184": 1065,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1087
+  },
+  [],
+  [
+    1089
+  ],
+  "i want to build full stack project for my 4 year hackathon resume",
+  {},
+  {
+    "_140": 1078,
+    "_147": 1094,
+    "_35": 1095,
+    "_151": 1096,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1097,
+    "_160": 161
+  },
+  "c4f2177f-708f-46d1-aaf6-e52f2d4780ce",
+  [
+    1070
+  ],
+  {
+    "_358": 567,
+    "_158": 1099
+  },
+  1780147526.069482,
+  {
+    "_353": 354,
+    "_355": 1098
+  },
+  {
+    "_180": 1064,
+    "_373": -5,
+    "_184": 1065,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1092,
+    "_147": 1103,
+    "_151": 1104,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1105,
+    "_160": 161
+  },
+  "2c5d3867-06d8-410a-b022-6559661c86af",
+  [
+    1078
+  ],
+  {
+    "_358": 567,
+    "_158": 1107
+  },
+  {
+    "_353": 354,
+    "_355": 1106
+  },
+  {
+    "_563": 26,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1101,
+    "_147": 1111,
+    "_151": 1112,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1113,
+    "_160": 161
+  },
+  "client-created-root",
+  [
+    1092
+  ],
+  {
+    "_358": 567,
+    "_158": 1115
+  },
+  {
+    "_353": 354,
+    "_355": 1114
+  },
+  {
+    "_565": 26,
+    "_190": 10,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  [
+    1101
+  ],
+  {
+    "_140": 1109,
+    "_145": 1707
+  },
+  {
+    "_140": 1101,
+    "_141": 1700,
+    "_143": 1109,
+    "_145": 1701
+  },
+  {
+    "_140": 1092,
+    "_141": 1693,
+    "_143": 1101,
+    "_145": 1694
+  },
+  {
+    "_140": 1078,
+    "_141": 1686,
+    "_143": 1092,
+    "_145": 1687
+  },
+  {
+    "_140": 1070,
+    "_141": 1676,
+    "_143": 1078,
+    "_145": 1677
+  },
+  {
+    "_140": 1053,
+    "_141": 1670,
+    "_143": 1070,
+    "_145": 1671
+  },
+  {
+    "_140": 1044,
+    "_141": 1659,
+    "_143": 1053,
+    "_145": 1660
+  },
+  {
+    "_140": 1030,
+    "_141": 1652,
+    "_143": 1044,
+    "_145": 1653
+  },
+  {
+    "_140": 1021,
+    "_141": 1642,
+    "_143": 1030,
+    "_145": 1643
+  },
+  {
+    "_140": 1013,
+    "_141": 1635,
+    "_143": 1021,
+    "_145": 1636
+  },
+  {
+    "_140": 1004,
+    "_141": 1629,
+    "_143": 1013,
+    "_145": 1630
+  },
+  {
+    "_140": 995,
+    "_141": 1622,
+    "_143": 1004,
+    "_145": 1623
+  },
+  {
+    "_140": 945,
+    "_141": 1615,
+    "_143": 995,
+    "_145": 1616
+  },
+  {
+    "_140": 936,
+    "_141": 1584,
+    "_143": 945,
+    "_145": 1585
+  },
+  {
+    "_140": 922,
+    "_141": 1577,
+    "_143": 936,
+    "_145": 1578
+  },
+  {
+    "_140": 914,
+    "_141": 1567,
+    "_143": 922,
+    "_145": 1568
+  },
+  {
+    "_140": 896,
+    "_141": 1561,
+    "_143": 914,
+    "_145": 1562
+  },
+  {
+    "_140": 882,
+    "_141": 1550,
+    "_143": 896,
+    "_145": 1551
+  },
+  {
+    "_140": 874,
+    "_141": 1540,
+    "_143": 882,
+    "_145": 1541
+  },
+  {
+    "_140": 827,
+    "_141": 1534,
+    "_143": 874,
+    "_145": 1535
+  },
+  {
+    "_140": 818,
+    "_141": 1509,
+    "_143": 827,
+    "_145": 1510
+  },
+  {
+    "_140": 804,
+    "_141": 1502,
+    "_143": 818,
+    "_145": 1503
+  },
+  {
+    "_140": 796,
+    "_141": 1492,
+    "_143": 804,
+    "_145": 1493
+  },
+  {
+    "_140": 735,
+    "_141": 1486,
+    "_143": 796,
+    "_145": 1487
+  },
+  {
+    "_140": 721,
+    "_141": 1450,
+    "_143": 735,
+    "_145": 1451
+  },
+  {
+    "_140": 712,
+    "_141": 1440,
+    "_143": 721,
+    "_145": 1441
+  },
+  {
+    "_140": 704,
+    "_141": 1433,
+    "_143": 712,
+    "_145": 1434
+  },
+  {
+    "_140": 648,
+    "_141": 1427,
+    "_143": 704,
+    "_145": 1428
+  },
+  {
+    "_140": 634,
+    "_141": 1395,
+    "_143": 648,
+    "_145": 1396
+  },
+  {
+    "_140": 584,
+    "_141": 1385,
+    "_143": 634,
+    "_145": 1386
+  },
+  {
+    "_140": 570,
+    "_141": 1356,
+    "_143": 584,
+    "_145": 1357
+  },
+  {
+    "_140": 556,
+    "_141": 1346,
+    "_143": 570,
+    "_145": 1347
+  },
+  {
+    "_140": 544,
+    "_141": 1338,
+    "_143": 556,
+    "_145": 1339
+  },
+  {
+    "_140": 495,
+    "_141": 1332,
+    "_143": 544,
+    "_145": 1333
+  },
+  {
+    "_140": 481,
+    "_141": 1303,
+    "_143": 495,
+    "_145": 1304
+  },
+  {
+    "_140": 413,
+    "_141": 1293,
+    "_143": 481,
+    "_145": 1294
+  },
+  {
+    "_140": 399,
+    "_141": 1255,
+    "_143": 413,
+    "_145": 1256
+  },
+  {
+    "_140": 381,
+    "_141": 1245,
+    "_143": 399,
+    "_145": 1246
+  },
+  {
+    "_140": 362,
+    "_141": 1233,
+    "_143": 381,
+    "_145": 1234
+  },
+  {
+    "_140": 144,
+    "_141": 1223,
+    "_143": 362,
+    "_145": 1224
+  },
+  {
+    "_140": 62,
+    "_141": 1158,
+    "_143": 144,
+    "_145": 1159
+  },
+  {
+    "_140": 62,
+    "_147": 1160,
+    "_35": 149,
+    "_37": 150,
+    "_151": 1161,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1162,
+    "_160": 161,
+    "_162": 163
+  },
+  [],
+  {
+    "_358": 359,
+    "_158": 1222
+  },
+  {
+    "_353": 354,
+    "_355": 1221
+  },
+  {
+    "_164": 1163,
+    "_166": 26,
+    "_167": 1164,
+    "_169": 1165,
+    "_171": 1166,
+    "_173": 90,
+    "_174": 1167,
+    "_176": 1168,
+    "_178": 1169,
+    "_180": 181,
+    "_182": 183,
+    "_184": 185,
+    "_186": 185,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 144,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1220
+  },
+  [],
+  [
+    1195,
+    1196,
+    1197,
+    1198,
+    1199
+  ],
+  [],
+  {
+    "_192": 1170,
+    "_194": 1171,
+    "_196": 1172,
+    "_198": 1173,
+    "_200": 1174,
+    "_202": 1175,
+    "_204": 1176,
+    "_206": 1177,
+    "_208": 1178,
+    "_210": 1179,
+    "_212": 1180,
+    "_214": 1181,
+    "_216": 1182,
+    "_218": 1183,
+    "_220": 1184,
+    "_222": 1185,
+    "_224": 1186,
+    "_226": 1187,
+    "_228": 1188,
+    "_230": 1189,
+    "_232": 1190,
+    "_234": 1191,
+    "_236": 1192,
+    "_238": 1193,
+    "_240": 1194
+  },
+  [],
+  [
+    191
+  ],
+  {
+    "_140": 269,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 268,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 267,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 266,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 265,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 264,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 263,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 262,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 261,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 260,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 259,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 258,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 257,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 256,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 255,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 254,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 253,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 252,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 251,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 250,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 249,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 248,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 247,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 246,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 242,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_275": 338,
+    "_277": -5,
+    "_278": 339,
+    "_280": 340,
+    "_43": 1216,
+    "_283": 1217,
+    "_285": 343,
+    "_287": 343,
+    "_31": 288,
+    "_34": 344,
+    "_290": 1218,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 327,
+    "_277": -5,
+    "_278": 328,
+    "_280": 329,
+    "_43": 1212,
+    "_283": 1213,
+    "_285": 332,
+    "_287": 332,
+    "_31": 288,
+    "_34": 333,
+    "_290": 1214,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 316,
+    "_277": -5,
+    "_278": 317,
+    "_280": 318,
+    "_43": 1208,
+    "_283": 1209,
+    "_285": 321,
+    "_287": 321,
+    "_31": 288,
+    "_34": 322,
+    "_290": 1210,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 305,
+    "_277": -5,
+    "_278": 306,
+    "_280": 307,
+    "_43": 1204,
+    "_283": 1205,
+    "_285": 310,
+    "_287": 310,
+    "_31": 288,
+    "_34": 311,
+    "_290": 1206,
+    "_292": -5,
+    "_293": -5
+  },
+  {
+    "_275": 276,
+    "_277": -5,
+    "_278": 279,
+    "_280": 281,
+    "_43": 1200,
+    "_283": 1201,
+    "_285": 286,
+    "_287": 286,
+    "_31": 288,
+    "_34": 289,
+    "_290": 1202,
+    "_292": -5,
+    "_293": -5
+  },
+  [],
+  [],
+  {
+    "_34": 289,
+    "_288": 294,
+    "_295": 296,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 1203,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [],
+  [],
+  {
+    "_34": 311,
+    "_288": 313,
+    "_295": 314,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 1207,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [],
+  [],
+  {
+    "_34": 322,
+    "_288": 324,
+    "_295": 325,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 1211,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [],
+  [],
+  {
+    "_34": 333,
+    "_288": 335,
+    "_295": 336,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 1215,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [],
+  [],
+  {
+    "_34": 344,
+    "_288": 346,
+    "_295": 347,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 1219,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [
+    352
+  ],
+  [
+    357
+  ],
+  {},
+  {
+    "_140": 144,
+    "_147": 1225,
+    "_35": 365,
+    "_37": 366,
+    "_151": 1226,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1227,
+    "_160": 161
+  },
+  [
+    62
+  ],
+  {
+    "_358": 378,
+    "_158": 1232
+  },
+  {
+    "_353": 354,
+    "_355": 1231
+  },
+  {
+    "_369": 1228,
+    "_371": 1229,
+    "_180": 181,
+    "_373": -5,
+    "_184": 185,
+    "_186": 185,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1230
+  },
+  [],
+  [
+    377
+  ],
+  {},
+  {
+    "_140": 362,
+    "_147": 1235,
+    "_35": 384,
+    "_37": 385,
+    "_151": 1236,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1237,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    144
+  ],
+  {
+    "_358": 359,
+    "_158": 1244
+  },
+  {
+    "_353": 354,
+    "_355": 1243
+  },
+  {
+    "_167": 1238,
+    "_169": 1239,
+    "_171": 1240,
+    "_173": 90,
+    "_176": 1241,
+    "_178": 1242,
+    "_180": 393,
+    "_182": 183,
+    "_184": 394,
+    "_186": 394,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 381,
+    "_190": 10
+  },
+  [],
+  [],
+  [],
+  [],
+  [
+    191
+  ],
+  [
+    396
+  ],
+  {},
+  {
+    "_140": 381,
+    "_147": 1247,
+    "_35": 402,
+    "_37": 403,
+    "_151": 1248,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1249,
+    "_160": 161
+  },
+  [
+    362
+  ],
+  {
+    "_358": 378,
+    "_158": 1254
+  },
+  {
+    "_353": 354,
+    "_355": 1253
+  },
+  {
+    "_369": 1250,
+    "_371": 1251,
+    "_180": 393,
+    "_373": -5,
+    "_184": 394,
+    "_186": 394,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1252
+  },
+  [],
+  [
+    410
+  ],
+  {},
+  {
+    "_140": 399,
+    "_147": 1257,
+    "_35": 416,
+    "_37": 417,
+    "_151": 1258,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1259,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    381
+  ],
+  {
+    "_358": 359,
+    "_158": 1292
+  },
+  {
+    "_353": 354,
+    "_355": 1291
+  },
+  {
+    "_164": 1260,
+    "_166": 26,
+    "_167": 1261,
+    "_169": 1262,
+    "_171": 1263,
+    "_173": 90,
+    "_174": 1264,
+    "_176": 1265,
+    "_178": 1266,
+    "_180": 427,
+    "_182": 183,
+    "_184": 428,
+    "_186": 428,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 413,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1290
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 1267,
+    "_194": 1268,
+    "_196": 1269,
+    "_198": 1270,
+    "_200": 1271,
+    "_202": 1272,
+    "_204": 1273,
+    "_206": 1274,
+    "_208": 1275,
+    "_210": 1276,
+    "_212": 1277,
+    "_214": 1278,
+    "_216": 1279,
+    "_218": 1280,
+    "_220": 1281,
+    "_222": 1282,
+    "_224": 1283,
+    "_226": 1284,
+    "_228": 1285,
+    "_230": 1286,
+    "_232": 1287,
+    "_234": 1288,
+    "_236": 1289
+  },
+  [],
+  [
+    191
+  ],
+  {
+    "_140": 475,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 473,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 472,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 471,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 470,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 469,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 468,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 467,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 466,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 465,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 464,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 463,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 462,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 461,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 460,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 459,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 458,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 457,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 456,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 455,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 454,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 453,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 452,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  [
+    352
+  ],
+  [
+    478
+  ],
+  {},
+  {
+    "_140": 413,
+    "_147": 1295,
+    "_35": 484,
+    "_37": 485,
+    "_151": 1296,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1297,
+    "_160": 161
+  },
+  [
+    399
+  ],
+  {
+    "_358": 378,
+    "_158": 1302
+  },
+  {
+    "_353": 354,
+    "_355": 1301
+  },
+  {
+    "_369": 1298,
+    "_371": 1299,
+    "_180": 427,
+    "_373": -5,
+    "_184": 428,
+    "_186": 428,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1300
+  },
+  [],
+  [
+    492
+  ],
+  {},
+  {
+    "_140": 481,
+    "_147": 1305,
+    "_35": 498,
+    "_37": 499,
+    "_151": 1306,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1307,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    413
+  ],
+  {
+    "_358": 359,
+    "_158": 1331
+  },
+  {
+    "_353": 354,
+    "_355": 1330
+  },
+  {
+    "_164": 1308,
+    "_166": 26,
+    "_167": 1309,
+    "_169": 1310,
+    "_171": 1311,
+    "_173": 90,
+    "_174": 1312,
+    "_176": 1313,
+    "_178": 1314,
+    "_180": 509,
+    "_182": 183,
+    "_184": 510,
+    "_186": 510,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 495,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1329
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 1315,
+    "_194": 1316,
+    "_196": 1317,
+    "_198": 1318,
+    "_200": 1319,
+    "_202": 1320,
+    "_204": 1321,
+    "_206": 1322,
+    "_208": 1323,
+    "_210": 1324,
+    "_212": 1325,
+    "_214": 1326,
+    "_216": 1327,
+    "_218": 1328
+  },
+  [],
+  [
+    191
+  ],
+  {
+    "_140": 538,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 537,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 536,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 535,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 534,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 533,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 532,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 531,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 530,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 529,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 528,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 527,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 526,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 525,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  [
+    352
+  ],
+  [
+    541
+  ],
+  {},
+  {
+    "_140": 495,
+    "_147": 1334,
+    "_35": 547,
+    "_151": 1335,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1336,
+    "_160": 161
+  },
+  [
+    481
+  ],
+  {
+    "_358": 359,
+    "_158": 1337
+  },
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 544,
+    "_147": 1340,
+    "_35": 559,
+    "_151": 1341,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1342,
+    "_160": 161
+  },
+  [
+    495
+  ],
+  {
+    "_358": 567,
+    "_158": 1345
+  },
+  {
+    "_353": 354,
+    "_355": 1344
+  },
+  {
+    "_563": 26,
+    "_178": 1343,
+    "_180": 509,
+    "_182": 183,
+    "_184": 510,
+    "_186": 510,
+    "_187": 90,
+    "_47": 48,
+    "_189": 556,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    191
+  ],
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 556,
+    "_147": 1348,
+    "_35": 573,
+    "_37": 574,
+    "_151": 1349,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1350,
+    "_160": 161
+  },
+  [
+    544
+  ],
+  {
+    "_358": 378,
+    "_158": 1355
+  },
+  {
+    "_353": 354,
+    "_355": 1354
+  },
+  {
+    "_369": 1351,
+    "_371": 1352,
+    "_180": 509,
+    "_373": -5,
+    "_184": 510,
+    "_186": 510,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1353
+  },
+  [],
+  [
+    581
+  ],
+  {},
+  {
+    "_140": 570,
+    "_147": 1358,
+    "_35": 587,
+    "_37": 588,
+    "_151": 1359,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1360,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    556
+  ],
+  {
+    "_358": 359,
+    "_158": 1384
+  },
+  {
+    "_353": 354,
+    "_355": 1383
+  },
+  {
+    "_164": 1361,
+    "_166": 26,
+    "_167": 1362,
+    "_169": 1363,
+    "_171": 1364,
+    "_173": 90,
+    "_174": 1365,
+    "_176": 1366,
+    "_180": 597,
+    "_182": 183,
+    "_184": 598,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 584,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1382
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 1367,
+    "_194": 1368,
+    "_196": 1369,
+    "_198": 1370,
+    "_200": 1371,
+    "_202": 1372,
+    "_204": 1373,
+    "_206": 1374,
+    "_208": 1375,
+    "_210": 1376,
+    "_212": 1377,
+    "_214": 1378,
+    "_216": 1379,
+    "_218": 1380,
+    "_220": 1381
+  },
+  [],
+  {
+    "_140": 628,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 627,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 626,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 625,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 624,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 623,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 622,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 621,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 620,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 619,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 618,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 617,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 616,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 615,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 614,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  [
+    352
+  ],
+  [
+    631
+  ],
+  {},
+  {
+    "_140": 584,
+    "_147": 1387,
+    "_35": 637,
+    "_37": 638,
+    "_151": 1388,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1389,
+    "_160": 161
+  },
+  [
+    570
+  ],
+  {
+    "_358": 378,
+    "_158": 1394
+  },
+  {
+    "_353": 354,
+    "_355": 1393
+  },
+  {
+    "_369": 1390,
+    "_371": 1391,
+    "_180": 597,
+    "_373": -5,
+    "_184": 598,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1392
+  },
+  [],
+  [
+    645
+  ],
+  {},
+  {
+    "_140": 634,
+    "_147": 1397,
+    "_35": 651,
+    "_37": 652,
+    "_151": 1398,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1399,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    584
+  ],
+  {
+    "_358": 359,
+    "_158": 1426
+  },
+  {
+    "_353": 354,
+    "_355": 1425
+  },
+  {
+    "_164": 1400,
+    "_166": 26,
+    "_167": 1401,
+    "_169": 1402,
+    "_171": 1403,
+    "_173": 90,
+    "_174": 1404,
+    "_176": 1405,
+    "_180": 661,
+    "_182": 183,
+    "_184": 662,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 648,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1424
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 1406,
+    "_194": 1407,
+    "_196": 1408,
+    "_198": 1409,
+    "_200": 1410,
+    "_202": 1411,
+    "_204": 1412,
+    "_206": 1413,
+    "_208": 1414,
+    "_210": 1415,
+    "_212": 1416,
+    "_214": 1417,
+    "_216": 1418,
+    "_218": 1419,
+    "_220": 1420,
+    "_222": 1421,
+    "_224": 1422,
+    "_226": 1423
+  },
+  [],
+  {
+    "_140": 698,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 697,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 696,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 695,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 694,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 693,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 692,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 691,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 690,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 689,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 688,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 687,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 686,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 685,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 684,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 683,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 682,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_140": 681,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  [
+    352
+  ],
+  [
+    701
+  ],
+  {},
+  {
+    "_140": 648,
+    "_147": 1429,
+    "_35": 707,
+    "_151": 1430,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1431,
+    "_160": 161
+  },
+  [
+    634
+  ],
+  {
+    "_358": 359,
+    "_158": 1432
+  },
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 704,
+    "_147": 1435,
+    "_35": 715,
+    "_151": 1436,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1437,
+    "_160": 161
+  },
+  [
+    648
+  ],
+  {
+    "_358": 567,
+    "_158": 1439
+  },
+  {
+    "_353": 354,
+    "_355": 1438
+  },
+  {
+    "_563": 26,
+    "_180": 661,
+    "_182": 183,
+    "_184": 662,
+    "_187": 90,
+    "_47": 48,
+    "_189": 712,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 712,
+    "_147": 1442,
+    "_35": 724,
+    "_37": 725,
+    "_151": 1443,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1444,
+    "_160": 161
+  },
+  [
+    704
+  ],
+  {
+    "_358": 378,
+    "_158": 1449
+  },
+  {
+    "_353": 354,
+    "_355": 1448
+  },
+  {
+    "_369": 1445,
+    "_371": 1446,
+    "_180": 661,
+    "_373": -5,
+    "_184": 662,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1447
+  },
+  [],
+  [
+    732
+  ],
+  {},
+  {
+    "_140": 721,
+    "_147": 1452,
+    "_35": 738,
+    "_37": 739,
+    "_151": 1453,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1454,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    712
+  ],
+  {
+    "_358": 359,
+    "_158": 1485
+  },
+  {
+    "_353": 354,
+    "_355": 1484
+  },
+  {
+    "_164": 1455,
+    "_166": 26,
+    "_167": 1456,
+    "_169": 1457,
+    "_171": 1458,
+    "_173": 90,
+    "_174": 1459,
+    "_176": 1460,
+    "_180": 748,
+    "_182": 183,
+    "_184": 749,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 735,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1483
+  },
+  [],
+  [
+    1478
+  ],
+  [],
+  {
+    "_192": 1461,
+    "_194": 1462,
+    "_196": 1463,
+    "_198": 1464,
+    "_200": 1465,
+    "_202": 1466,
+    "_204": 1467,
+    "_206": 1468,
+    "_208": 1469,
+    "_210": 1470,
+    "_212": 1471,
+    "_214": 1472,
+    "_216": 1473,
+    "_218": 1474,
+    "_220": 1475,
+    "_222": 1476,
+    "_224": 1477
+  },
+  [],
+  {
+    "_140": 783,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 782,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 781,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 780,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 779,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 778,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 777,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 776,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 775,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 774,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 773,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 772,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 771,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 770,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 769,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 768,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 767,
+    "_243": 14,
+    "_244": 26,
+    "_245": 474
+  },
+  {
+    "_275": 276,
+    "_277": -5,
+    "_278": 785,
+    "_280": 786,
+    "_43": 1479,
+    "_283": 1480,
+    "_285": 286,
+    "_287": 286,
+    "_31": 288,
+    "_34": 289,
+    "_290": 1481,
+    "_292": -5,
+    "_293": -5
+  },
+  [],
+  [],
+  {
+    "_34": 289,
+    "_288": 294,
+    "_295": 296,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 1482,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [
+    352
+  ],
+  [
+    793
+  ],
+  {},
+  {
+    "_140": 735,
+    "_147": 1488,
+    "_35": 799,
+    "_151": 1489,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1490,
+    "_160": 161
+  },
+  [
+    721
+  ],
+  {
+    "_358": 359,
+    "_158": 1491
+  },
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 796,
+    "_147": 1494,
+    "_35": 807,
+    "_37": 808,
+    "_151": 1495,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1496,
+    "_160": 161
+  },
+  [
+    735
+  ],
+  {
+    "_358": 378,
+    "_158": 1501
+  },
+  {
+    "_353": 354,
+    "_355": 1500
+  },
+  {
+    "_369": 1497,
+    "_371": 1498,
+    "_180": 748,
+    "_373": -5,
+    "_184": 749,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1499
+  },
+  [],
+  [
+    815
+  ],
+  {},
+  {
+    "_140": 804,
+    "_147": 1504,
+    "_35": 821,
+    "_151": 1505,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1506,
+    "_160": 161
+  },
+  [
+    796
+  ],
+  {
+    "_358": 567,
+    "_158": 1508
+  },
+  {
+    "_353": 354,
+    "_355": 1507
+  },
+  {
+    "_180": 748,
+    "_373": -5,
+    "_184": 749,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 818,
+    "_147": 1511,
+    "_35": 830,
+    "_151": 1512,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1513,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    804
+  ],
+  {
+    "_358": 359,
+    "_158": 1533
+  },
+  {
+    "_353": 354,
+    "_355": 1532
+  },
+  {
+    "_164": 1514,
+    "_166": 26,
+    "_167": 1515,
+    "_169": 1516,
+    "_171": 1517,
+    "_173": 90,
+    "_174": 1518,
+    "_176": 1519,
+    "_180": 839,
+    "_182": 183,
+    "_184": 840,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 827,
+    "_841": 842,
+    "_843": 844,
+    "_845": 846,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1531
+  },
+  [],
+  [],
+  [],
+  {
+    "_192": 1520,
+    "_194": 1521,
+    "_196": 1522,
+    "_198": 1523,
+    "_200": 1524,
+    "_202": 1525,
+    "_204": 1526,
+    "_206": 1527,
+    "_208": 1528,
+    "_210": 1529,
+    "_212": 1530
+  },
+  [],
+  {
+    "_140": 868,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 867,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 866,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 865,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 864,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 863,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 862,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 861,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 860,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 859,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 858,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  [
+    352
+  ],
+  [
+    871
+  ],
+  {},
+  {
+    "_140": 827,
+    "_147": 1536,
+    "_35": 877,
+    "_151": 1537,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1538,
+    "_160": 161
+  },
+  [
+    818
+  ],
+  {
+    "_358": 359,
+    "_158": 1539
+  },
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 874,
+    "_147": 1542,
+    "_35": 885,
+    "_37": 886,
+    "_151": 1543,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1544,
+    "_160": 161
+  },
+  [
+    827
+  ],
+  {
+    "_358": 378,
+    "_158": 1549
+  },
+  {
+    "_353": 354,
+    "_355": 1548
+  },
+  {
+    "_369": 1545,
+    "_371": 1546,
+    "_180": 839,
+    "_373": -5,
+    "_184": 840,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1547
+  },
+  [],
+  [
+    893
+  ],
+  {},
+  {
+    "_140": 882,
+    "_147": 1552,
+    "_35": 899,
+    "_151": 1553,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1554,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    874
+  ],
+  {
+    "_358": 359,
+    "_158": 1560
+  },
+  {
+    "_353": 354,
+    "_355": 1559
+  },
+  {
+    "_167": 1555,
+    "_169": 1556,
+    "_171": 1557,
+    "_173": 90,
+    "_905": 906,
+    "_176": 1558,
+    "_180": 908,
+    "_182": 183,
+    "_184": 909,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 896,
+    "_190": 10
+  },
+  [],
+  [],
+  [],
+  [],
+  [
+    911
+  ],
+  {},
+  {
+    "_140": 896,
+    "_147": 1563,
+    "_35": 917,
+    "_151": 1564,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1565,
+    "_160": 161
+  },
+  [
+    882
+  ],
+  {
+    "_358": 359,
+    "_158": 1566
+  },
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 914,
+    "_147": 1569,
+    "_35": 925,
+    "_37": 926,
+    "_151": 1570,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1571,
+    "_160": 161
+  },
+  [
+    896
+  ],
+  {
+    "_358": 378,
+    "_158": 1576
+  },
+  {
+    "_353": 354,
+    "_355": 1575
+  },
+  {
+    "_369": 1572,
+    "_371": 1573,
+    "_180": 908,
+    "_373": -5,
+    "_184": 909,
+    "_173": 90,
+    "_905": 906,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1574
+  },
+  [],
+  [
+    933
+  ],
+  {},
+  {
+    "_140": 922,
+    "_147": 1579,
+    "_35": 939,
+    "_151": 1580,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1581,
+    "_160": 161
+  },
+  [
+    914
+  ],
+  {
+    "_358": 567,
+    "_158": 1583
+  },
+  {
+    "_353": 354,
+    "_355": 1582
+  },
+  {
+    "_180": 908,
+    "_373": -5,
+    "_184": 909,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 936,
+    "_147": 1586,
+    "_35": 948,
+    "_151": 1587,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1588,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    922
+  ],
+  {
+    "_358": 359,
+    "_158": 1614
+  },
+  {
+    "_353": 354,
+    "_355": 1613
+  },
+  {
+    "_164": 1589,
+    "_166": 26,
+    "_167": 1590,
+    "_169": 1591,
+    "_171": 1592,
+    "_173": 90,
+    "_174": 1593,
+    "_176": 1594,
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 945,
+    "_845": 846,
+    "_190": 10
+  },
+  {
+    "_31": 349,
+    "_350": 1612
+  },
+  [],
+  [
+    1607
+  ],
+  [],
+  {
+    "_192": 1595,
+    "_194": 1596,
+    "_196": 1597,
+    "_198": 1598,
+    "_200": 1599,
+    "_202": 1600,
+    "_204": 1601,
+    "_206": 1602,
+    "_208": 1603,
+    "_210": 1604,
+    "_212": 1605,
+    "_214": 1606
+  },
+  [],
+  {
+    "_140": 982,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 981,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 980,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 979,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 978,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 977,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 976,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 975,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 974,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 973,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 972,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_140": 971,
+    "_243": 14,
+    "_244": 14,
+    "_245": -5
+  },
+  {
+    "_275": 338,
+    "_277": -5,
+    "_278": 984,
+    "_280": 985,
+    "_43": 1608,
+    "_283": 1609,
+    "_285": 343,
+    "_287": 343,
+    "_31": 288,
+    "_34": 344,
+    "_290": 1610,
+    "_292": -5,
+    "_293": -5
+  },
+  [],
+  [],
+  {
+    "_34": 344,
+    "_288": 346,
+    "_295": 347,
+    "_297": -5,
+    "_298": -5,
+    "_299": -5,
+    "_300": -5,
+    "_301": -5,
+    "_283": 1611,
+    "_303": -5,
+    "_304": -5
+  },
+  [],
+  [
+    352
+  ],
+  [
+    992
+  ],
+  {},
+  {
+    "_140": 945,
+    "_147": 1617,
+    "_35": 998,
+    "_151": 1618,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1619,
+    "_160": 161
+  },
+  [
+    936
+  ],
+  {
+    "_358": 567,
+    "_158": 1621
+  },
+  {
+    "_353": 354,
+    "_355": 1620
+  },
+  {
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_189": 995,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 995,
+    "_147": 1624,
+    "_35": 1007,
+    "_151": 1625,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1626,
+    "_160": 161
+  },
+  [
+    945
+  ],
+  {
+    "_358": 567,
+    "_158": 1628
+  },
+  {
+    "_353": 354,
+    "_355": 1627
+  },
+  {
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_189": 1004,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1004,
+    "_147": 1631,
+    "_35": 1016,
+    "_151": 1632,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1633,
+    "_160": 161
+  },
+  [
+    995
+  ],
+  {
+    "_358": 359,
+    "_158": 1634
+  },
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 1013,
+    "_147": 1637,
+    "_35": 1024,
+    "_151": 1638,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1639,
+    "_160": 161
+  },
+  [
+    1004
+  ],
+  {
+    "_358": 567,
+    "_158": 1641
+  },
+  {
+    "_353": 354,
+    "_355": 1640
+  },
+  {
+    "_563": 26,
+    "_180": 957,
+    "_182": 183,
+    "_184": 958,
+    "_187": 90,
+    "_47": 48,
+    "_189": 1021,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1021,
+    "_147": 1644,
+    "_35": 1033,
+    "_37": 1034,
+    "_151": 1645,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1646,
+    "_160": 161
+  },
+  [
+    1013
+  ],
+  {
+    "_358": 378,
+    "_158": 1651
+  },
+  {
+    "_353": 354,
+    "_355": 1650
+  },
+  {
+    "_369": 1647,
+    "_371": 1648,
+    "_180": 957,
+    "_373": -5,
+    "_184": 958,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1649
+  },
+  [],
+  [
+    1041
+  ],
+  {},
+  {
+    "_140": 1030,
+    "_147": 1654,
+    "_35": 1047,
+    "_151": 1655,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1656,
+    "_160": 161
+  },
+  [
+    1021
+  ],
+  {
+    "_358": 567,
+    "_158": 1658
+  },
+  {
+    "_353": 354,
+    "_355": 1657
+  },
+  {
+    "_180": 957,
+    "_373": -5,
+    "_184": 958,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1044,
+    "_147": 1661,
+    "_35": 1056,
+    "_37": 1057,
+    "_151": 1662,
+    "_153": 154,
+    "_155": 26,
+    "_156": 157,
+    "_158": 1663,
+    "_160": 161,
+    "_162": 163
+  },
+  [
+    1030
+  ],
+  {
+    "_358": 359,
+    "_158": 1669
+  },
+  {
+    "_353": 354,
+    "_355": 1668
+  },
+  {
+    "_167": 1664,
+    "_169": 1665,
+    "_171": 1666,
+    "_173": 90,
+    "_176": 1667,
+    "_180": 1064,
+    "_182": 183,
+    "_184": 1065,
+    "_187": 90,
+    "_47": 48,
+    "_188": 26,
+    "_189": 1053,
+    "_845": 846,
+    "_190": 10
+  },
+  [],
+  [],
+  [],
+  [],
+  [
+    1067
+  ],
+  {},
+  {
+    "_140": 1053,
+    "_147": 1672,
+    "_35": 1073,
+    "_151": 1673,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1674,
+    "_160": 161
+  },
+  [
+    1044
+  ],
+  {
+    "_358": 359,
+    "_158": 1675
+  },
+  {
+    "_353": 551,
+    "_552": 553
+  },
+  {
+    "_190": 10,
+    "_550": 26
+  },
+  {},
+  {
+    "_140": 1070,
+    "_147": 1678,
+    "_35": 1081,
+    "_37": 1082,
+    "_151": 1679,
+    "_153": 154,
+    "_156": 157,
+    "_158": 1680,
+    "_160": 161
+  },
+  [
+    1053
+  ],
+  {
+    "_358": 378,
+    "_158": 1685
+  },
+  {
+    "_353": 354,
+    "_355": 1684
+  },
+  {
+    "_369": 1681,
+    "_371": 1682,
+    "_180": 1064,
+    "_373": -5,
+    "_184": 1065,
+    "_173": 90,
+    "_190": 10,
+    "_188": 14
+  },
+  [],
+  {
+    "_374": 1683
+  },
+  [],
+  [
+    1089
+  ],
+  {},
+  {
+    "_140": 1078,
+    "_147": 1688,
+    "_35": 1095,
+    "_151": 1689,
+    "_153": 154,
+    "_156": 561,
+    "_158": 1690,
+    "_160": 161
+  },
+  [
+    1070
+  ],
+  {
+    "_358": 567,
+    "_158": 1692
+  },
+  {
+    "_353": 354,
+    "_355": 1691
+  },
+  {
+    "_180": 1064,
+    "_373": -5,
+    "_184": 1065,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1092,
+    "_147": 1695,
+    "_151": 1696,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1697,
+    "_160": 161
+  },
+  [
+    1078
+  ],
+  {
+    "_358": 567,
+    "_158": 1699
+  },
+  {
+    "_353": 354,
+    "_355": 1698
+  },
+  {
+    "_563": 26,
+    "_190": 10,
+    "_565": 26,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  {
+    "_140": 1101,
+    "_147": 1702,
+    "_151": 1703,
+    "_153": 154,
+    "_155": 26,
+    "_156": 561,
+    "_158": 1704,
+    "_160": 161
+  },
+  [
+    1092
+  ],
+  {
+    "_358": 567,
+    "_158": 1706
+  },
+  {
+    "_353": 354,
+    "_355": 1705
+  },
+  {
+    "_565": 26,
+    "_190": 10,
+    "_188": 14
+  },
+  [
+    553
+  ],
+  {},
+  [
+    1101
+  ],
+  "GLOBAL",
+  "https://vercel.com/",
+  "https://openweathermap.org/api",
+  "https://render.com/",
+  "https://www.netlify.com/",
+  "https://www.mongodb.com/atlas",
+  "https://www.progressive.com",
+  "https://www.statefarm.com",
+  "https://github.com/openclaw/openclaw",
+  "dd",
+  {
+    "_1728": 1729,
+    "_1730": 1731
+  },
+  "disablePrefetch",
+  "shouldPrefetchAccount",
+  "shouldPrefetchUser",
+  "shouldPrefetchSystemHints",
+  "promoteCss",
+  "disableSSR",
+  "stripModulepreloadImports",
+  "statsigGateEvaluationsPromise",
+  [
+    "P",
+    1727
+  ],
+  "traceId",
+  "1740991492203430983",
+  "traceTime",
+  1781532600032
+]

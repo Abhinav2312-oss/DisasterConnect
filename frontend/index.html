@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DisasterConnect - Community Response</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .home { max-width: 1000px; margin: 0 auto; padding: 48px 20px; }
+        .home-hero { padding: clamp(28px, 6vw, 64px); text-align: center; }
+        .home-hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin-bottom: 12px; }
+        .home-hero p { color: var(--text-secondary); max-width: 650px; margin: 0 auto 24px; }
+        .home-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+        .home-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 20px; }
+        .home-links a { display: block; padding: 20px; color: var(--text-primary); text-decoration: none; }
+        .home-links p { color: var(--text-secondary); margin-top: 6px; }
+    </style>
+</head>
+<body>
+    <main class="home">
+        <section class="glass-panel home-hero">
+            <h1>DisasterConnect</h1>
+            <p>Coordinate community response with incident reports, live safety maps, emergency shelters, and volunteer SOS support.</p>
+            <div class="home-actions">
+                <a class="btn btn-primary" href="login.html">Sign in</a>
+                <a class="btn btn-success" href="register.html">Create an account</a>
+            </div>
+        </section>
+        <section class="home-links" aria-label="Explore DisasterConnect">
+            <a class="glass-panel" href="map.html"><strong>Live safety map</strong><p>View reported incidents and registered shelters.</p></a>
+            <a class="glass-panel" href="disasters.html"><strong>Incident reports</strong><p>Review community-submitted reports.</p></a>
+            <a class="glass-panel" href="register.html"><strong>Volunteer</strong><p>Register to respond to emergency SOS requests.</p></a>
+        </section>
+    </main>
+</body>
+</html>

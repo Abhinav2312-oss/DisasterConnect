@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Dashboard - DisasterConnect</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .volunteer-location-status {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        .sos-empty-state {
+            color: var(--text-secondary);
+            text-align: center;
+            margin: auto;
+            padding: 24px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fa-solid fa-kit-medical"></i> DisasterConnect <span>Volunteer</span>
+        </div>
+        <div class="nav-user">
+            <div class="nav-user-info">
+                <div class="nav-user-name" id="userName">Loading...</div>
+                <div class="nav-user-role">Emergency Responder</div>
+            </div>
+            <button class="btn btn-danger" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </button>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <!-- Stats Row -->
+        <div class="stats-grid">
+            <div class="glass-panel stat-card">
+                <div class="stat-info">
+                    <h3>Pending SOS</h3>
+                    <p id="pendingSosCount">0</p>
+                </div>
+                <div class="stat-icon pending">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+            </div>
+            
+            <div class="glass-panel stat-card">
+                <div class="stat-info">
+                    <h3>My Active Missions</h3>
+                    <p id="myAcceptedCount">0</p>
+                </div>
+                <div class="stat-icon accepted">
+                    <i class="fa-solid fa-handshake-angle"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Workspace -->
+        <div class="main-grid">
+            <!-- Leaflet Interactive Map -->
+            <div class="glass-panel map-card">
+                <div class="map-header">
+                    <h2><i class="fa-solid fa-map-location-dot" style="color: var(--primary);"></i> Live SOS Map</h2>
+                    <p class="volunteer-location-status" id="locationStatus" role="status" aria-live="polite">Location sharing starts after sign-in and permission.</p>
+                </div>
+                <div id="map"></div>
+            </div>
+
+            <!-- SOS Realtime Feeds -->
+            <div class="glass-panel list-card">
+                <div class="list-header">
+                    <h2><i class="fa-solid fa-bullhorn" style="color: var(--danger);"></i> SOS Alerts</h2>
+                    <span class="badge badge-pending" id="liveStatusBadge" role="status" aria-live="polite">Connecting...</span>
+                </div>
+                <div class="list-container" id="sosContainer">
+                    <!-- Cards will be populated dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Socket.io JS -->
+    <script src="/socket.io/socket.io.js"></script>
+    <!-- Volunteer Controller JS -->
+    <script src="js/volunteer.js"></script>
+</body>
+</html>

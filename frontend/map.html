@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Map - DisasterConnect</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: var(--bg-primary);
+        }
+
+        #map {
+            height: 100vh;
+            width: 100%;
+            z-index: 1;
+        }
+
+        /* Float a nice header over the full-screen map */
+        .map-overlay-header {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1000;
+            pointer-events: none;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        .map-overlay-card {
+            pointer-events: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 24px;
+            border-radius: 12px;
+        }
+
+        .map-overlay-card h1 {
+            font-size: 1.25rem;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .map-overlay-card h1 span {
+            color: var(--primary);
+        }
+
+        .map-overlay-actions {
+            display: flex;
+            gap: 12px;
+        }
+
+        .map-overlay-actions .btn {
+            padding: 8px 16px;
+            font-size: 0.85rem;
+        }
+
+        .map-weather-card {
+            position: absolute;
+            left: 20px;
+            bottom: 20px;
+            z-index: 1000;
+            width: min(320px, calc(100% - 40px));
+            padding: 18px;
+        }
+
+        .map-weather-card h2 {
+            font-size: 1rem;
+        }
+
+        .map-weather-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 10px 0;
+        }
+
+        .map-weather-temp {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .map-weather-detail {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            .map-overlay-header {
+                top: 10px;
+                width: calc(100% - 20px);
+            }
+
+            .map-overlay-card {
+                padding: 12px;
+            }
+
+            .map-overlay-card h1 {
+                font-size: 0.95rem;
+            }
+
+            .map-overlay-actions .btn {
+                padding: 8px;
+                font-size: 0;
+            }
+
+            .map-overlay-actions .btn i {
+                font-size: 1rem;
+            }
+
+            .map-weather-card {
+                left: 10px;
+                bottom: 10px;
+                width: min(320px, calc(100% - 20px));
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Floating Header -->
+    <div class="map-overlay-header">
+        <div class="glass-panel map-overlay-card">
+            <h1><i class="fa-solid fa-earth-americas" style="color: var(--primary);"></i> DisasterConnect <span>Live Map</span></h1>
+            <div class="map-overlay-actions">
+                <a href="volunteer.html" class="btn btn-primary"><i class="fa-solid fa-handshake-angle"></i> Volunteer Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="glass-panel map-weather-card" aria-labelledby="mapWeatherHeading">
+        <h2 id="mapWeatherHeading"><i class="fa-solid fa-cloud-bolt" style="color: var(--warning);"></i> Local weather</h2>
+        <div class="map-weather-info" aria-live="polite">
+            <div class="map-weather-temp" id="mapWeatherTemp">--</div>
+            <div>
+                <div id="mapWeatherDescription">Weather not loaded</div>
+                <div class="map-weather-detail" id="mapWeatherDetails">Choose “Load local weather” to request a forecast.</div>
+            </div>
+        </div>
+        <p class="map-weather-detail" style="margin-bottom: 10px;">Approximate coordinates (rounded to about 1 km) are sent to Open-Meteo when you load weather. Follow official alerts for emergency guidance.</p>
+        <button class="btn btn-primary" id="mapWeatherButton" type="button">Load local weather</button>
+    </section>
+
+    <div id="map"></div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Socket.io Client -->
+    <script src="/socket.io/socket.io.js"></script>
+    <!-- Custom Map JS -->
+    <script src="js/map.js"></script>
+</body>
+
+</html>

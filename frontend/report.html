@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an incident - DisasterConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="auth-wrapper">
+        <section class="glass-panel auth-card">
+            <header class="auth-header">
+                <h1>Report an incident</h1>
+                <p>Share verified details with the response team.</p>
+            </header>
+            <p id="locationStatus" role="status" style="margin-bottom:16px;color:var(--text-secondary);"></p>
+            <form id="reportForm">
+                <label for="title">Title</label>
+                <input type="text" id="title" maxlength="120" required>
+                <label for="description" style="margin-top:16px;">Description</label>
+                <textarea id="description" rows="4" maxlength="2000" required></textarea>
+                <label for="type" style="margin-top:16px;">Disaster type</label>
+                <select id="type">
+                    <option>Flood</option>
+                    <option>Earthquake</option>
+                    <option>Fire</option>
+                    <option>Cyclone</option>
+                    <option>Tsunami</option>
+                    <option>Other</option>
+                </select>
+                <label for="severity" style="margin-top:16px;">Severity</label>
+                <select id="severity">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                    <option>Critical</option>
+                </select>
+                <label for="latitude" style="margin-top:16px;">Latitude</label>
+                <input type="number" id="latitude" min="-90" max="90" step="any" required>
+                <label for="longitude" style="margin-top:16px;">Longitude</label>
+                <input type="number" id="longitude" min="-180" max="180" step="any" required>
+                <button class="btn" id="useLocation" type="button" style="margin-top:12px;">Use my location</button>
+                <label for="image" style="margin-top:16px;">Photo (optional)</label>
+                <input type="file" id="image" accept="image/jpeg,image/png,image/webp,image/gif">
+                <button class="btn btn-primary" type="submit" style="width:100%;margin-top:20px;">Submit report</button>
+            </form>
+            <p class="auth-footer"><a href="dashboard.html">Back to dashboard</a></p>
+        </section>
+    </main>
+    <script src="js/report.js"></script>
+</body>
+</html>
